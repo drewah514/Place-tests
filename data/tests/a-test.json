@@ -1,0 +1,594 @@
+{
+  "id": "a-test",
+  "slug": "a-test",
+  "status": "ready",
+  "title": "A-Test: Ambitious Agility",
+  "documentTitle": "THE A-TEST",
+  "subtitle": "Pairing Forward Drive with Adaptive Wisdom",
+  "descriptor": "A leadership diagnostic for movement, readiness, and responsive leadership",
+  "intro": [
+    "The A-Test helps you reflect on how well your drive and adaptability work together. It looks at whether your ambition has clear aim and whether your agility helps you respond wisely as conditions change."
+  ],
+  "scale": [
+    {
+      "value": 1,
+      "label": "Absent"
+    },
+    {
+      "value": 2,
+      "label": "Adrift"
+    },
+    {
+      "value": 3,
+      "label": "Aiming"
+    },
+    {
+      "value": 4,
+      "label": "Active"
+    }
+  ],
+  "instructions": [
+    "Complete each part by rating yourself in each category from 1 to 4 using the Scoring Descriptions. Choose the closest fit, not the ideal answer or the temporary exception. If two scores feel accurate, choose the lower score. Record each category score in the blank provided.",
+    "Transfer your scores to the scorecard for each part of the test. Add the total and mark the result as Low, Medium, or High using the score range provided.",
+    "Use your Low, Medium, or High marks to locate your Combined Result. This result shows how the major areas of the test are working together and helps identify your current PLACE.",
+    "Follow the Next Step listed in Your Combined Results. Then return to the Strengthening Your PLACE section for the category or categories identified and complete the action step that matches your current score.",
+    "Revisit the scoring categories after intentional practice. Look for visible evidence of growth, then continue strengthening one category at a time."
+  ],
+  "parts": [
+    {
+      "id": "ambition",
+      "title": "PART I: THE AMBITION TEST",
+      "shortTitle": "Ambition",
+      "subtitle": "Clarifying the drive before the movement",
+      "scorecardTitle": "PART I: THE AMBITION TEST SCORECARD",
+      "maxScore": 16,
+      "ranges": [
+        {
+          "label": "Low",
+          "min": 4,
+          "max": 8
+        },
+        {
+          "label": "Medium",
+          "min": 9,
+          "max": 13
+        },
+        {
+          "label": "High",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "categories": [
+        {
+          "id": "aspire-with-aim",
+          "partId": "ambition",
+          "order": 1,
+          "name": "Aspire with Aim",
+          "prompt": "Are you setting measurable, values-driven ambitions?",
+          "body": "Aspiring with Aim means connecting ambition to a clear, meaningful, and measurable target. It is not chasing every opportunity or moving just to stay busy. Strong aspiration helps leaders know what deserves pursuit, why it matters, what progress should look like, and what repeated actions will help move the work forward. Healthy aim includes a starting point, a target, a timeline, and actions the leader can actually influence.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Your ambition lacks clear direction. You may have energy, desire, frustration, or ideas, but they are not connected to a meaningful target. Movement is difficult because the destination is unclear, so you may coast, delay, or stay busy without real progress."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "You want to move forward, but the target keeps shifting. You may chase what others celebrate, take on too many goals, or stay active just to feel productive. Ambition is present, but your fuel is spread too thin because the aim is not yet anchored."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "You are reconnecting ambition to something meaningful. You are beginning to name goals, priorities, and milestones that shape your pace. The aim is improving, but it still needs a clearer starting point, target, timeline, and repeated actions that can move the goal forward."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Your ambition is clear, meaningful, measurable, and focused. You are not chasing everything; you are pursuing the right things with purpose. Your goals are limited enough to receive your best energy, and you know the outcomes you are pursuing and the actions that help create progress."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Reconnect ambition to a meaningful reason. Think of the moment, need, conviction, or burden that first stirred your desire to lead forward. Write down what still deserves movement now and why it matters. Let that reason become the starting line again."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "Write one clear ambition statement for this season. Make it personal, focused, and tied to your values. Do not write a broad slogan. Write one sentence that names what deserves your energy and what does not."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "Turn one ambition into a clear goal. Name the starting point, the target, the timeline, and three repeated actions that can help move the goal forward. Put the actions on your calendar and review progress weekly so aim turns into motion."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Review your current ambitions and test whether they are clear, meaningful, measurable, and limited enough to receive real focus. Remove or revise any goal that is vague, performative, or outside your influence. Keep the goals that have a clear outcome, clear actions, and enough fuel to move forward."
+            }
+          ]
+        },
+        {
+          "id": "assess-with-authenticity",
+          "partId": "ambition",
+          "order": 2,
+          "name": "Assess with Authenticity",
+          "prompt": "Are you honestly evaluating where you are and where you need to go?",
+          "body": "Assessing with Authenticity means honestly reading the dashboard before deciding where to go next. The dashboard is the evidence, feedback, results, limits, and warning signs that show what is really happening. Honest assessment helps leaders distinguish activity from traction, or real progress, and make decisions based on reality rather than image, assumption, or applause.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "You avoid honest reflection about what is really happening. You may rely on instinct, image, activity, or assumption instead of looking clearly at results, feedback, and patterns. The dashboard is available, but you are not using it."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "You assess occasionally, but usually after pressure, conflict, or disappointment has already exposed a problem. You may count activity, such as meetings, tasks, or effort, without checking whether the work is creating real progress. Assessment is reactive more than routine."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "You are becoming more willing to examine reality honestly. You ask better questions, listen more, and pay closer attention to evidence. You are beginning to notice whether your measures show real progress, but the practice still needs a steadier rhythm."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "You have built honest assessment into your leadership rhythm. You use reliable evidence, feedback, and clear signs of progress to understand what is actually happening. You distinguish motion from movement and use truth to improve the work instead of protecting your image."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Check one leadership instinct against evidence before assuming it is accurate. At the end of the day, write down one moment where you led by instinct. Ask whether you were right, reactive, defensive, or missing information."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "Choose one current goal or responsibility and ask whether you are measuring activity or real progress. Activity shows what is being done. Real progress shows whether the work is moving toward the intended result. Write one better sign that would show real progress."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "Document one decision from question to result. Write what you knew at the beginning, what evidence you used, what was unclear, what action you took, and what result followed. Use the review to improve how you assess the next decision."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Create a short assessment routine for one real decision or pattern. Ask what is true, what is assumed, what evidence supports the conclusion, what progress is visible, and what still needs to be checked. Use the answers to improve the work, not protect your ego."
+            }
+          ]
+        },
+        {
+          "id": "analyze-with-acuity",
+          "partId": "ambition",
+          "order": 3,
+          "name": "Analyze with Acuity",
+          "prompt": "Are you interpreting what you learn with wisdom and insight?",
+          "body": "Analyzing with Acuity means making sense of what the evidence reveals. It helps leaders separate facts from assumptions, notice patterns, distinguish symptoms from causes, and connect insight to action. Strong analysis keeps leaders from fixing the wrong problem, blaming the wrong people, or letting pressure choose the next move.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "You may move quickly, but you do not consistently interpret what is happening. Activity can outrun understanding. You may respond to symptoms without identifying the real issue beneath them."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "You are processing information, but without a clear method. You may swing between overthinking and acting too quickly. One number, one complaint, or one loud reaction can carry too much weight before the deeper cause is understood."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "You are beginning to notice patterns, causes, and signals more clearly. You pause more often to ask what events mean, not only what happened. Insight is improving, but it still needs repeated practice with real situations, conflicting signals, and multiple perspectives."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "You interpret information with wisdom and focus. You connect facts, context, timing, people, assumptions, and consequences before acting. Your analysis helps you find the real reasons beneath the problem, test your first interpretation, and choose next steps with less confusion."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Slow one decision down long enough to separate facts from assumptions. Before acting, ask, “What is the real issue here?” Write one fact, one assumption, and one question that still needs an answer."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "Use a simple question about the real reason beneath the problem before deciding. Ask, “What is driving what I am seeing?” Name three possible causes before choosing the most likely one. Do not settle for the first explanation if the pattern may be deeper."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "Study one real situation until the pattern, risk, and best next move are clearer. Write a short explanation of what happened, why it may have happened, what assumption may be shaping your view, and what the next responsible move should be."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Use one thinking lens on a current issue before deciding. A thinking lens is simply the set of questions you use before deciding. Separate facts, assumptions, symptoms, real causes beneath the problem, risks, options, people affected, and likely consequences. Capture the process so you can repeat it later."
+            }
+          ]
+        },
+        {
+          "id": "act-with-apprehension",
+          "partId": "ambition",
+          "order": 4,
+          "name": "Act with Apprehension",
+          "prompt": "Are you acting with deliberate seriousness rather than fear or haste?",
+          "body": "Acting with Apprehension means moving with responsible seriousness, not fear. It recognizes that meaningful action affects people, timing, trust, resources, and outcomes. Strong action is neither reckless nor paralyzed. It checks the sequence, accepts responsibility, communicates clearly, and moves when the next step is clear enough to take.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Important action is often avoided, delayed, or surrendered to fear. Decisions remain unresolved even when movement is needed. The weight of responsibility keeps you stuck instead of guiding wise action."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "You alternate between hesitation and impulsive action. Pressure may push you to move before checking the sequence, or it may keep you analyzing after the time for action has arrived. Your timing is inconsistent."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "You are learning to act with wise seriousness. You name what is at stake, consider who may be affected, choose a reasonable decision window, and move with greater intention. High-stakes moments can still unsettle your timing or confidence."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "You act with deliberate seriousness, not panic or avoidance. You understand the risk, accept responsibility, communicate the decision, and name the next check-in. Fear and urgency do not control the movement."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Choose one delayed decision and name the smallest responsible action you can take within twenty-four hours. Before acting, write the aim, the evidence you already have, and the risk of waiting too long. Then take the next faithful step."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "Create a decision window for one current issue. Identify what must be known, when the decision will be made, who may be affected, and what would justify changing course. This helps you avoid both impulsive action and endless delay."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "Before a significant action, write four lines: what is at stake, what restraint is needed, what decisive step is now required, and what you will check afterward to see whether the action helped. Use the note to guide your timing, tone, and movement."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Teach your decision process through one current example. Show how aim, assessment, analysis, and responsible seriousness worked together. Explain the target, the evidence, the interpretation, the action taken, and the check-in point. Then review whether the action produced movement that was timely, wise, and clear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agility",
+      "title": "PART II: THE AGILITY TEST",
+      "shortTitle": "Agility",
+      "subtitle": "Responding wisely when conditions change",
+      "scorecardTitle": "PART II: THE AGILITY TEST SCORECARD",
+      "maxScore": 16,
+      "ranges": [
+        {
+          "label": "Low",
+          "min": 4,
+          "max": 8
+        },
+        {
+          "label": "Medium",
+          "min": 9,
+          "max": 13
+        },
+        {
+          "label": "High",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "categories": [
+        {
+          "id": "awareness",
+          "partId": "agility",
+          "order": 1,
+          "name": "Awareness",
+          "prompt": "Are you tuned into what is happening around and within you?",
+          "body": "Awareness is noticing what is happening around you and within you. It includes your own reaction, the mood of the room, the signals people are sending, the data in front of you, and the road ahead. Strong awareness helps leaders respond to reality instead of operating on autopilot.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "You often miss important signals in the room, the team, or yourself. You may not notice tension, fatigue, confusion, resistance, or your own internal reaction until after it affects the situation. Awareness is not yet active."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "You pick up on some cues, but you are not always sure what they mean or what to do with them. You may sense tension without naming it or notice a shift without adjusting. Awareness is present, but not yet useful enough."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "You are growing in awareness. You pause more often, notice people and atmosphere more carefully, and pay attention to your own reactions. The practice still needs repetition so you can respond wisely under pressure."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "You remain present, focused, and relationally engaged, even when pressure rises. You notice signals early in yourself, in people, and in changing conditions and use them to shape your response. Awareness helps you adjust before small issues become larger problems."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Notice three signals before making a leadership move. In one meeting or conversation, pause and observe who is quiet, who seems tense, what the room feels like, and what your own reaction is telling you. Write down what you noticed."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "Pause when something feels off and name what you are seeing, sensing, or feeling. Ask one trusted person, “What am I missing in this situation?” Use the answer to make one small adjustment in how you respond."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "Keep a short awareness log so patterns become easier to recognize. Before two meetings, predict where tension, disengagement, or confusion may appear. Afterward, compare your prediction with what actually happened."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Build a scan-before-response routine. Before one meeting or decision, name what the room is showing, what the data is showing, what your reaction is showing, and what the road ahead may require. Use what you notice to shape your response."
+            }
+          ]
+        },
+        {
+          "id": "acumen",
+          "partId": "agility",
+          "order": 2,
+          "name": "Acumen",
+          "prompt": "Are you able to think clearly under pressure?",
+          "body": "Acumen is clear thinking under pressure. It helps you understand what the signals mean, ask better questions, weigh tradeoffs, understand risk, and make wise decisions when situations are complex. Strong acumen keeps your judgment usable before pressure turns into reaction.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Pressure scrambles your thinking. You may default to instinct, withdraw, react emotionally, or freeze when decisions become complex. Clear thinking is not yet dependable under stress."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "You are trying to make wise decisions, but too much information or emotion can overwhelm you. You may react first and understand later. Your thinking works at times, but pressure still disrupts it."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "You are learning to slow your thinking without losing momentum. You pause, ask better questions, and try to understand tradeoffs before deciding. Clear thinking is improving, but it still needs practice in difficult moments."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "You think strategically under pressure. You separate noise from what matters, ask useful questions, and interpret complexity before responding. Your judgment remains usable when the situation is difficult."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Name the pressure that makes clear thinking difficult. Before one decision, write down what is creating the pressure and three possible causes of the issue. This slows the impulsive loop and gives your thinking more room."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "Use one decision filter when the situation feels complex or emotional. A decision filter is a short checklist that slows you down and helps you think before you respond. Map the choices, consequences, tradeoffs, and people affected. Let the filter slow your pace and sharpen your judgment."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "Study one complicated issue until you can explain the tradeoffs simply. Write what the options are, what each option costs, and what each option protects. Clear explanation is evidence of clearer thinking."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Walk through one complex decision using a visible process. Identify competing pressures, risks, tradeoffs, affected people, and the best next step. Then name which signal matters most and why. Acumen grows when your process teaches you how to think through complexity, not only what answer to choose."
+            }
+          ]
+        },
+        {
+          "id": "adaptability",
+          "partId": "agility",
+          "order": 3,
+          "name": "Adaptability",
+          "prompt": "Are you able to pivot without losing momentum?",
+          "body": "Adaptability is the ability to shift wisely without losing purpose. It means releasing one approach and engaging the next when conditions require it, while protecting the mission, values, and essential outcomes. Strong adaptability keeps leaders from becoming rigid on one hand or aimless on the other.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Change disrupts you quickly. When plans shift, you may become rigid, frustrated, overwhelmed, or unsure how to continue. The larger goal is easily lost when the original plan falls apart."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "You change directions, but not always with focus. You may adjust too often, react to urgency, or keep tweaking without settling. Movement continues, but the purpose behind the adjustment is unclear."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "You are learning how to shift wisely. You can see when something is not working and make adjustments, but overcontrol, uncertainty, or lack of focus can still slow the pivot. Adaptability is forming."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "You pivot without losing momentum or mission. You communicate the reason for the shift, protect what must stay stable, give people enough release from the old approach, and help them move into the next step with steadiness. Flexibility is aligned with purpose."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Practice one small pivot without abandoning the larger goal. Choose a minor disruption and write how you reacted, what stayed important, and what a wiser adjustment would look like. Rehearse that response before the next shift comes."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "Decide in advance what signal would require you to change approach. Before making a shift, ask what focus the change serves. Let the larger aim guide the adjustment instead of urgency, frustration, or novelty."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "Build a Plan A and Plan B for one current responsibility. Name what can change, what must stay protected, and when you will decide whether to shift. Practice explaining the adjustment clearly."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Build a pivot plan for one important responsibility. Name the purpose, the flexible pieces, the non-negotiables, and the signal that would require a different approach. Include what may change, what must stay steady, how people will be supported, and when the shift will be reviewed."
+            }
+          ]
+        },
+        {
+          "id": "anticipation",
+          "partId": "agility",
+          "order": 4,
+          "name": "Anticipation",
+          "prompt": "Are you reading what is ahead and preparing wisely?",
+          "body": "Anticipation is the practice of looking ahead before pressure peaks. It helps leaders scan the curve ahead, notice what may be coming, prepare people and resources early, and create margin for wise response. Strong anticipation does not require perfect prediction; it requires thoughtful preparation before urgency becomes alarm.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "You are often caught off guard by problems, opportunities, or pressure. You respond late because you have not looked ahead with enough attention. Preparation usually begins after urgency has already arrived."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "You think ahead sometimes, but inconsistently. You may notice what could happen next without taking early action. Anticipation is present, but it does not yet create enough margin."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "You are beginning to prepare with more thoughtfulness. You build some buffer, scan for upcoming needs, and think about possible next steps. The habit is growing, but it still needs a steadier rhythm."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "You look ahead with wisdom and prepare before pressure peaks. You build margin, consider likely scenarios, position people or resources early, and prepare before the next curve becomes urgent. Anticipation helps prevent avoidable crisis."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Absent",
+              "text": "Identify one pressure or opportunity likely to arrive soon. Write three “what if” questions and one possible response for each. Anticipation begins by practicing the discipline of thinking ahead."
+            },
+            {
+              "value": 2,
+              "label": "Adrift",
+              "text": "Make one early preparation move before the situation becomes urgent. Choose one upcoming event, deadline, or decision and take one action now that will create margin later."
+            },
+            {
+              "value": 3,
+              "label": "Aiming",
+              "text": "Build a 30-60-90 day lookahead for one important outcome. Name what should happen three months from now, then work backward to what must happen in sixty days, thirty days, and this week."
+            },
+            {
+              "value": 4,
+              "label": "Active",
+              "text": "Lead a 30-60-90 day lookahead for one responsibility. Identify likely pressures, opportunities, decisions, and preparation moves before they become urgent. Anticipation matures when preparation begins before pressure peaks."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": {
+    "type": "twoPartMatrix",
+    "rowPartId": "ambition",
+    "columnPartId": "agility",
+    "matrix": {
+      "Low": {
+        "Low": {
+          "id": "ambition-low__agility-low",
+          "title": "Stalled and Scrambling",
+          "metaphor": "Engine Idling, Dashboard Dark",
+          "body": "Ambition and Agility both need attention. You may feel busy but not directed, or cautious without clear movement. Goals may be unclear, indicators may be underused, and changing conditions may create confusion before you can respond with confidence.",
+          "nextStep": "Raise Ambition to 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "ambition"
+        },
+        "Medium": {
+          "id": "ambition-low__agility-medium",
+          "title": "Revving Without Release",
+          "metaphor": "Responsive, But Aimless",
+          "body": "Agility is beginning to develop, but Ambition is too low to give the movement enough direction. You may respond to conditions, accommodate changes, or keep things moving, yet lack the drive or aspiration that gives adaptive movement a meaningful target.",
+          "nextStep": "Raise Ambition to 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "ambition"
+        },
+        "High": {
+          "id": "ambition-low__agility-high",
+          "title": "Capable, But Unmotivated",
+          "metaphor": "Quick Shifts, Unclear Destination",
+          "body": "Agility is strong, but Ambition is underdeveloped. You may adjust, respond, and shift well, but without enough drive the movement can become scattered or overly accommodating. This result shows capability that needs a clearer push toward meaningful goals.",
+          "nextStep": "Raise Ambition to 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "ambition"
+        }
+      },
+      "Medium": {
+        "Low": {
+          "id": "ambition-medium__agility-low",
+          "title": "Pushing Without Pivoting",
+          "metaphor": "Aiming in Low Gear",
+          "body": "Ambition is emerging, but Agility is too weak to carry it through changing conditions. You may know what you want and feel some drive to move, but you may not yet read indicators, timing, or changing conditions well enough to respond wisely.",
+          "nextStep": "Raise Agility to 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "agility"
+        },
+        "Medium": {
+          "id": "ambition-medium__agility-medium",
+          "title": "In Gear, Still Calibrating",
+          "metaphor": "Acceleration Under Calibration",
+          "body": "Ambition and Agility are both developing. You are moving, reading conditions more often, and beginning to pair drive with responsiveness. The pattern is promising, but it is not yet dependable enough to hold under pressure, urgency, or sudden change.",
+          "nextStep": "Raise Agility to 14 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "agility"
+        },
+        "High": {
+          "id": "ambition-medium__agility-high",
+          "title": "Chasing With Vision, Moving With Mastery",
+          "metaphor": "Agile Engine, Developing Aim",
+          "body": "Agility is strong, and Ambition is developing. You can read conditions and respond well, but the drive behind the movement still needs refinement. This result suggests you are capable of adaptive movement, but your goals and aspiration must become stronger to keep the movement from becoming reactive.",
+          "nextStep": "Raise Ambition to 14 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "ambition"
+        }
+      },
+      "High": {
+        "Low": {
+          "id": "ambition-high__agility-low",
+          "title": "Driven, But Disjointed",
+          "metaphor": "High Drive, Slow Shift",
+          "body": "Ambition is strong, but Agility is lagging. You likely carry urgency, goals, and desire to advance, but you may keep pressing in the same gear when the conditions call for a different response. The issue is not lack of drive; it is the need for wiser adaptation.",
+          "nextStep": "Raise Agility to 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "agility"
+        },
+        "Medium": {
+          "id": "ambition-high__agility-medium",
+          "title": "Strong Drive, Emerging Dexterity",
+          "metaphor": "Drive with Dashboard Discipline",
+          "body": "Ambition is strong, and Agility is developing. You have meaningful drive and are beginning to read conditions more carefully. The next growth point is making responsiveness consistent enough that your ambition does not outrun timing, feedback, or changing realities.",
+          "nextStep": "Raise Agility to 14 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "agility"
+        },
+        "High": {
+          "id": "ambition-high__agility-high",
+          "title": "Aligned and Agile",
+          "metaphor": "Accelerated and Attuned",
+          "body": "Ambition and Agility are reinforcing one another. You have drive, but you also read conditions, respond to indicators, and shift when needed. This is the strongest Ambitious Agility bracket because movement is both purposeful and responsive.",
+          "nextStep": "Keep both Ambition and Agility in the High range with scores of 14 or higher. Work toward a score of 4 in every category, one at a time. After you complete this step, rescore the test and take the next step.",
+          "target": "all"
+        }
+      }
+    }
+  }
+}

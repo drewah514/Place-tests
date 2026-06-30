@@ -1,0 +1,844 @@
+{
+  "id": "l-test",
+  "slug": "l-test",
+  "status": "ready",
+  "title": "L-Test: Limitless Learning",
+  "documentTitle": "THE L-TEST",
+  "subtitle": "Learning Through Past, Present, and Future",
+  "descriptor": "A leadership diagnostic for growth that remembers, practices, and multiplies wisdom.",
+  "intro": [
+    "The L-Test helps you reflect on how your learning is taking shape across time. It looks at how you draw wisdom from the past, practice learning in the present, and carry growth into the future."
+  ],
+  "scale": [
+    {
+      "value": 1,
+      "label": "Lagging"
+    },
+    {
+      "value": 2,
+      "label": "Loose"
+    },
+    {
+      "value": 3,
+      "label": "Lukewarm"
+    },
+    {
+      "value": 4,
+      "label": "Locked"
+    }
+  ],
+  "instructions": [
+    "Complete each part by rating yourself in each category from 1 to 4 using the Scoring Descriptions. Choose the closest fit, not the ideal answer or the temporary exception. If two scores feel accurate, choose the lower score. Record each category score in the blank provided.",
+    "Transfer your scores to the scorecard for each part of the test. Add the total and mark the result as Low, Medium, or High using the score range provided.",
+    "Use your Low, Medium, or High marks to locate your Combined Result. This result shows how the major areas of the test are working together and helps identify your current PLACE.",
+    "Follow the Next Step listed in Your Combined Results. Then return to the Strengthening Your PLACE section for the category or categories identified and complete the action step that matches your current score.",
+    "Revisit the scoring categories after intentional practice. Look for visible evidence of growth, then continue strengthening one category at a time."
+  ],
+  "parts": [
+    {
+      "id": "looking-to-the-past",
+      "title": "PART I: LOOKING TO THE PAST",
+      "shortTitle": "Looking to the Past",
+      "subtitle": "Retrieving wisdom from what has already been",
+      "scorecardTitle": "PART I: LOOKING TO THE PAST SCORECARD",
+      "maxScore": 16,
+      "ranges": [
+        {
+          "label": "Low",
+          "min": 4,
+          "max": 8
+        },
+        {
+          "label": "Medium",
+          "min": 9,
+          "max": 13
+        },
+        {
+          "label": "High",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "categories": [
+        {
+          "id": "lighting",
+          "partId": "looking-to-the-past",
+          "order": 1,
+          "name": "Lighting",
+          "prompt": "Are you illuminating your past?",
+          "body": "Lighting is the practice of looking back with purpose. It helps you see lessons hidden in past experiences, including mistakes, wins, patterns, and turning points. Strong lighting turns memory into wisdom that can guide present choices.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "You rarely stop to reflect on past experiences. Mistakes, wins, and patterns are often left unexamined, so lessons are easy to miss. The past is behind you, but it is not yet teaching you."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You reflect occasionally, usually after a major success or failure. Smaller lessons often pass by unnoticed. Reflection matters to you, but it is not yet a steady practice."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are beginning to review your past with more intention. You want to learn from experience, but busyness, distraction, or discomfort can still weaken the rhythm. Some lessons are being captured, but not consistently."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You regularly review past experiences with honesty and clarity. You notice patterns, name lessons, and let what you have learned guide current choices. Your past becomes a source of wisdom instead of unused memory."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Choose one recent experience before its lesson fades. Write down what happened, what you learned, and how that lesson could help you lead differently next time. Do not look for a huge breakthrough. Start by shining light on one ordinary moment."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "At the end of the week, look for one small lesson you normally would have missed. It may be a quiet success, a repeated frustration, a missed opportunity, or a pattern in your response. Record it in a journal so learning does not disappear."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Turn reflection into a weekly review. Set aside ten minutes to ask what went well, what did not, and what lesson should guide next week. Write one usable sentence from the review and look at it before the next week begins."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Share one lesson from your reflection with a trusted person. Ask what they see that you may have missed. Add their insight to your notes and decide how it should shape your next choice. Lighting grows stronger when reflection is tested through wise conversation."
+            }
+          ]
+        },
+        {
+          "id": "locating",
+          "partId": "looking-to-the-past",
+          "order": 2,
+          "name": "Locating",
+          "prompt": "Are you finding the lessons and markers that shape your growth?",
+          "body": "Locating means naming where growth actually happened. It helps you identify the events, decisions, relationships, pressures, or turning points that shaped you. Strong locating reviews the leadership “game film” clearly enough to name the behavior, the perceived benefit, the cost, the loop, and the replacement to practice.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "You rarely identify where important lessons were learned. The past may feel vague, and you may move forward without understanding what shaped you. Growth markers are not yet clear."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You can name some general lessons, but it is harder to pinpoint the specific moments, causes, or choices behind them. You may remember what happened without understanding why it mattered. The map is beginning, but still unclear."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are beginning to track lessons and growth markers more intentionally. You can identify some turning points, but you do not record or revisit them consistently. The map is forming, but it needs clearer markers."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You regularly locate and record the experiences that shaped your growth. You know where you have grown, where you have stumbled, and how those moments affect your leadership now. Your past is organized enough to guide future choices."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Mark the exact place where one recent lesson was learned. Choose a challenge and write down where the turning point happened, what caused it, and what it taught you. Naming one marker helps your past become clearer."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Create a simple lesson log. Each week, record one moment where growth happened and what triggered it. Over time, these notes will show the places, people, pressures, and decisions that are shaping you."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Map one past season by naming three lessons that still guide you. Write the event, the lesson, and how it affects your leadership now. Review the map before a similar situation appears again."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Create a growth map for one important season of leadership. Use four columns: event, lesson, marker, and current decision. Name how that season still informs your leadership now. Keep the map where you can use past wisdom instead of leaving it as vague memory."
+            }
+          ]
+        },
+        {
+          "id": "lifting",
+          "partId": "looking-to-the-past",
+          "order": 3,
+          "name": "Lifting",
+          "prompt": "Are you being lifted through leadership, and lifting others in return?",
+          "body": "Lifting is using your growth to help someone else grow. It includes encouragement, mentoring, coaching, listening, feedback, and creating space for others to rise. Strong lifting raises growth instead of merely criticizing performance.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Your attention is mostly on your own development. You may feel unsure that you have enough wisdom, time, or confidence to help someone else grow. Supporting others is not yet intentional."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You care about helping others and may encourage people from time to time. However, support happens mostly when the moment appears rather than through a steady rhythm. Others may not know they can rely on your investment."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are beginning to support others more intentionally through advice, check-ins, coaching, or encouragement. The impact is visible, but the rhythm is still uneven. Your lift needs consistency before others can depend on it."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You regularly make time to lift others. You mentor, encourage, listen, coach, and create space for people to grow. Your leadership helps others rise, not only observe your growth."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Remember someone who once lifted you. Write down what they did, why it mattered, and how it helped you grow. Then lift one person this week through a specific word, act of support, or thoughtful check-in."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Choose one person who needs encouragement and give it clearly. Name something specific they have done well and explain why it matters. General praise fades quickly, but specific encouragement can strengthen confidence."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Build one consistent check-in that helps another person keep growing. Choose one person to encourage, coach, or support regularly. Keep the rhythm simple enough to continue and focused enough to be useful."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Create a dependable lifting rhythm. Decide who you will encourage, how often you will check in, and what kind of support helps them grow. Lifting matures when support becomes specific, steady, and easy to repeat."
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "partId": "looking-to-the-past",
+          "order": 4,
+          "name": "Listening",
+          "prompt": "Are you truly hearing what others are saying?",
+          "body": "Listening is the practice of hearing meaning, not only words. It requires patience, attention, questions, and the willingness to understand before responding. Strong listening gives feedback, loss, and present reality enough attention to teach before you react.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "You often interrupt, talk over others, or prepare your response while they are still speaking. This makes it difficult to understand the full message. Misunderstanding or missed learning happens often."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You try to listen, but you often move quickly into advice, correction, or solutions. You may hear the words but miss the deeper meaning. Listening is valued, but not yet patient or complete."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are beginning to listen more deeply. You hold space more often, ask better questions, and notice more than before. Distraction, impatience, or pressure can still shorten your attention."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You are fully engaged when others speak. You ask thoughtful questions, summarize what you heard, and make people feel understood. You listen for meaning, not only words."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Practice staying silent long enough to hear the whole message. In your next conversation, listen for two full minutes without interrupting, correcting, or preparing your response. Focus on understanding before answering."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Use one question that keeps the speaker talking before you offer solutions. Try, “Tell me more about that,” or “What do you need me to understand?” Use it in your next three conversations before giving advice."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "After an important conversation, write down what was said and what may have been meant. Notice emotion, hesitation, repeated words, or unspoken concerns. Listening deepens when you learn to hear meaning, not only words."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Ask a trusted person for feedback on your listening. Then practice one habit: pausing, asking a clarifying question, or summarizing what you heard before responding. Listening matures when people consistently experience understanding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "living-in-the-present",
+      "title": "PART II: LIVING IN THE PRESENT",
+      "shortTitle": "Living in the Present",
+      "subtitle": "Practicing wisdom in real time",
+      "scorecardTitle": "PART II: LIVING IN THE PRESENT SCORECARD",
+      "maxScore": 16,
+      "ranges": [
+        {
+          "label": "Low",
+          "min": 4,
+          "max": 8
+        },
+        {
+          "label": "Medium",
+          "min": 9,
+          "max": 13
+        },
+        {
+          "label": "High",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "categories": [
+        {
+          "id": "layering",
+          "partId": "living-in-the-present",
+          "order": 1,
+          "name": "Layering",
+          "prompt": "Does your integrity impact your inputs, outputs, and outcomes?",
+          "body": "Layering is the connection between what you believe, what you do, and what your actions produce. Your inputs, such as values and motives, shape your outputs, such as behavior and decisions. Those outputs create outcomes. Strong layering helps learning move from information to lived rhythm with integrity.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Your beliefs, actions, and results often feel disconnected. You may hold strong values, but they do not consistently shape daily behavior. The connection between who you are and what you produce is unclear."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You are starting to notice how your beliefs influence your behavior and results. You may reflect after decisions, but those reflections do not always lead to change. Integrity is visible in places, but not yet across the layers."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are reviewing how your intentions, actions, and outcomes connect. You are becoming more honest about where behavior matches values and where it does not. The layers are clearer, but they still need repeated review."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Your thinking, behavior, and results increasingly align. Your values show up in your decisions, habits, and follow-through. Integrity is visible from the inside of the decision to the outcome it produces."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Trace one daily decision from belief to behavior to result. Write down what you believed, what you did, and what happened because of it. This helps you see whether your values are actually shaping your actions."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Choose one recent action and work backward to the input that produced it. Ask what thought, value, fear, or assumption drove the behavior. Then ask whether that input matches the leader you want to become."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Review one decision each week through three layers: input, output, and outcome. Name what shaped the decision, what action followed, and what result it produced. Ask where integrity was strong, where it slipped, and what needs to change next time."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Review one important decision and identify where your values were visible and where your behavior may have sent a mixed signal. Record what you will preserve and what you will change. Layering matures when integrity becomes visible across repeated decisions."
+            }
+          ]
+        },
+        {
+          "id": "leveraging",
+          "partId": "living-in-the-present",
+          "order": 2,
+          "name": "Leveraging",
+          "prompt": "Are you maximizing your resources and relationships to grow?",
+          "body": "Leveraging is learning with the help of people, resources, and experiences beyond yourself. It may include mentors, peers, books, conversations, feedback, training, or examples from other settings. Strong leveraging means choosing the right voices and resources, not giving every voice the same weight.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "You mostly rely on your own perspective. You rarely seek feedback, wisdom, resources, or help from others. Growth can feel isolated because you are not using the support around you."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You sometimes reach out for input or use helpful resources, but there is no steady pattern. Growth often depends on what happens to come your way. You benefit from support, but you do not yet pursue it consistently."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are becoming more intentional about learning from people, books, conversations, tools, or mentors. Your growth network is forming, but it still needs regular contact and purpose. Learning is more active, but still occasional."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You have a reliable growth network. You seek wisdom, feedback, challenge, and resources with intention. Relationships and resources are used humbly and generously to strengthen growth."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Ask one trusted person for feedback that can help you grow beyond your own perspective. Choose something specific, such as communication, meetings, pressure, or follow-through. Listen without explaining."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Schedule one growth conversation with someone whose wisdom can stretch your thinking. Prepare three questions and one area where you want to grow. Leave with one idea you can apply within a week."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Map the people and resources currently shaping your growth. Include books, podcasts, mentors, peers, articles, or conversations. Then add one new input this month that stretches you beyond your normal thinking."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Review your growth network: the people, resources, and conversations that help you keep learning. Identify the strongest source and the biggest gap. Share one resource, make one introduction, or invite one person into a learning conversation this month."
+            }
+          ]
+        },
+        {
+          "id": "loving",
+          "partId": "living-in-the-present",
+          "order": 3,
+          "name": "Loving",
+          "prompt": "Are you learning to love people better as you grow?",
+          "body": "Loving means your growth makes you more patient, present, kind, and attentive to people. It does not mean avoiding accountability or pleasing everyone. Strong loving shows that wisdom is forming you because people experience your leadership as more respectful, compassionate, and easier to receive.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Your growth may not yet be making you easier to receive. Under pressure, your leadership can feel cold, reactive, impatient, or self-focused. Care may be present in your intentions but not clear in your behavior."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You genuinely want to support people, but your leadership can still feel rushed or transactional. You may overlook signals, move too quickly, or speak without enough patience. Love is visible at times, but not yet dependable under pressure."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are learning to slow down and lead with empathy. You are trying to see from other perspectives and respond with more thoughtfulness. Compassion is growing, but people may not experience it consistently yet."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You lead with patience, grace, attentiveness, and care. You listen well, encourage consistently, and adjust your leadership to meet people where they are. Your growth makes you more loving, not less approachable."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Ask someone close to you, “How could my growth make me easier to receive?” Listen without defending yourself. Choose one action this week that makes your leadership more patient, present, or caring."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Offer one specific affirmation that helps another person feel seen. Name the quality, action, or effort you noticed and why it mattered. Speak it clearly and sincerely instead of assuming they already know."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Choose one strained relationship and practice one concrete expression of love this week. That may mean listening longer, apologizing, showing patience, offering help, or responding with more gentleness. Notice how the relationship changes."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Turn one lesson about loving people better into a visible practice. Name the tone, timing, or response you need to change. Practice it with one person this week. Then identify one behavior that made that person feel more respected, heard, supported, or valued."
+            }
+          ]
+        },
+        {
+          "id": "leaning",
+          "partId": "living-in-the-present",
+          "order": 4,
+          "name": "Leaning",
+          "prompt": "Are you practicing what you have learned in daily life?",
+          "body": "Leaning is putting weight on what you have learned by practicing it in daily life. It moves learning from information to action. Strong leaning makes your decisions, conversations, and habits show evidence that the lesson has taken hold.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "You take in ideas, knowledge, or skills but rarely apply them. Lessons stay in notes, conversations, or memory instead of showing up in daily habits. Learning has not yet moved into practice."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You sometimes act on what you learn, but the practice fades quickly. A few lessons become visible, but many are forgotten when pressure or routine returns. Application is occasional, not dependable."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are beginning to practice what you have learned more steadily. Some habits are taking root, while others slip under pressure or distraction. Learning is becoming action, but still needs repetition."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You regularly put learning into practice. What you know can be seen in what you do, how you decide, and how you relate to others. Learning is integrated into daily leadership."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Take one lesson out of your notes and put it into one visible behavior. Choose something you recently learned and apply it within forty-eight hours. Learning begins to take hold when it changes what you do."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Attach one lesson to a daily cue so it does not stay abstract. Connect it to a meeting, commute, morning routine, or conversation pattern. A cue helps the lesson become practice instead of remaining an idea."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Practice one learned behavior long enough for it to become part of your normal leadership. Define the behavior, choose when you will use it, and track it for two weeks. Repetition turns learning into integration."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Turn one practiced lesson into a simple example you can follow again. Name the lesson, the behavior it changed, and the result you noticed. Leaning matures when learning becomes visible practice rather than unused information."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "longing-for-a-better-future",
+      "title": "PART III: LONGING FOR A BETTER FUTURE",
+      "shortTitle": "Longing for a Better Future",
+      "subtitle": "Building growth that lasts beyond the moment",
+      "scorecardTitle": "PART III: LONGING FOR A BETTER FUTURE SCORECARD",
+      "maxScore": 16,
+      "ranges": [
+        {
+          "label": "Low",
+          "min": 4,
+          "max": 8
+        },
+        {
+          "label": "Medium",
+          "min": 9,
+          "max": 13
+        },
+        {
+          "label": "High",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "categories": [
+        {
+          "id": "legacy",
+          "partId": "longing-for-a-better-future",
+          "order": 1,
+          "name": "Legacy",
+          "prompt": "Are you shaping growth that endures beyond you?",
+          "body": "Legacy is the part of your learning that can outlast your direct involvement. It includes the lessons, values, stories, practices, and people you invest in so wisdom can continue beyond you. Strong legacy turns personal growth into something others can understand, use, and carry forward.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Your focus is mainly on your own growth, results, or responsibilities. You give little attention to what will last after you are no longer directly involved. Wisdom is not yet being prepared for others."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You think about legacy occasionally and may share lessons here and there. However, there is no steady pattern of investing in others or preserving what you have learned. What matters may still disappear when the moment passes."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are beginning to build with the future in mind. You may mentor, document lessons, or model practices for others to follow. Legacy is emerging, but wisdom still needs more intentional transfer."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You consistently invest in people, principles, and practices that can continue beyond you. You pass along what you have learned and prepare others to carry it further. Your growth is becoming clear enough for others to carry."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Name one lesson worth passing on instead of keeping it only in your own experience. Share the lesson and the story behind it with one person who could benefit from it. Legacy begins when wisdom leaves your memory and helps someone else."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Write down one story, principle, or question someone else may need later. Keep it simple and usable. Then look for one moment this week to share it in a conversation, meeting, or mentoring moment."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Build a recurring space where wisdom can be shared before it disappears. This may be a mentoring check-in, team reflection, family conversation, or written note. Make the transfer intentional instead of occasional."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Create one small resource that helps wisdom outlast your direct involvement. Use a written story, guiding question, leadership principle, or short mentoring outline. Make it clear enough that another person could use it without needing you to explain the whole story again."
+            }
+          ]
+        },
+        {
+          "id": "lasting",
+          "partId": "longing-for-a-better-future",
+          "order": 2,
+          "name": "Lasting",
+          "prompt": "Are you building rhythms that sustain long-term growth?",
+          "body": "Lasting is the ability to sustain growth through regular habits. It is not based on temporary motivation or occasional inspiration. Lasting learning becomes part of ordinary life through rhythms such as reflection, reading, review, practice, accountability, rest, and renewal.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "You do not yet have a steady learning rhythm. Growth comes in bursts, often from events, pressure, or temporary motivation. When the moment passes, the habit usually fades."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You have tried to build growth habits, but they do not consistently stick. You may start strong and then fall back into old patterns. The desire for rhythm is present, but the structure is weak."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are forming routines for growth, such as reading, journaling, reflection, or scheduled learning time. Some rhythms are working, while others are inconsistent. Growth is becoming more regular, but still needs protected repetition."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You have established learning rhythms that continue even when life is full. You show up for growth with consistency. Learning has become part of your normal pattern, not only a response to inspiration."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Choose one growth habit that can be sustained during an ordinary week. Set aside fifteen minutes for reading, reflection, journaling, or review. Keep it small enough to repeat when life is not dramatic or urgent."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Attach the habit to a simple schedule so it can continue after motivation fades. Pair it with coffee, a walk, lunch, a commute, or the end of the day. Existing rhythms make new habits easier to keep."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Track one growth habit long enough to see whether it is actually lasting. Practice it for twenty-one days and record what helped, what interrupted it, and what needs adjustment. Lasting growth needs evidence, not just intention."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Review one growth habit that has lasted and identify why it worked. Name the cue, schedule, support, or reminder that helped it continue. Use that insight to protect the habit and improve one weaker rhythm."
+            }
+          ]
+        },
+        {
+          "id": "leveling",
+          "partId": "longing-for-a-better-future",
+          "order": 3,
+          "name": "Leveling",
+          "prompt": "Are you intentionally rising to the next level in your leadership?",
+          "body": "Leveling is intentionally growing toward the next stage of leadership. It means naming what growth should look like, identifying the gap between current practice and future capacity, and taking measurable steps forward. Strong leveling keeps leaders from settling when deeper growth is possible.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "You are not clearly focused on growth right now. You may feel stuck, plateaued, or unsure what the next level would even look like. Development lacks direction."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You think about growth and sometimes act on it, but progress is inconsistent. Goals may be vague, delayed, or easily interrupted. You want to rise, but the path is not yet clear or steady."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are taking steps toward growth. You have set some goals or started building new practices, but progress still needs clearer measures and follow-through. The next level is becoming visible."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You consistently pursue meaningful growth. You reflect, set goals, measure progress, and take next steps with intention. Rising to the next level is a practiced leadership rhythm."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Name the next level before trying to reach it. Write one sentence describing what growth would look like in this season. Ask one person you respect what helped them grow in a similar area, then choose one recommendation to try."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Identify the gap between where you are and the level you say you want. Name one skill, habit, mindset, or responsibility that needs to improve. Block time this week to work on that area intentionally."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Break the next level into visible milestones you can practice and measure. Choose one micro-goal for the next seven days. Schedule it, complete it, and review what progress it created."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Define your next level with enough clarity to practice it. Name what growth would look like, what evidence would show progress, and what step should happen first. Leveling matures when development moves from general desire to measurable progress."
+            }
+          ]
+        },
+        {
+          "id": "launching",
+          "partId": "longing-for-a-better-future",
+          "order": 4,
+          "name": "Launching",
+          "prompt": "Are you propelling growth beyond yourself?",
+          "body": "Launching is releasing people, ideas, or opportunities so growth moves beyond you. It includes preparation, support, trust, and follow-up. Strong launching does not abandon others; it equips them to take responsibility and move forward before the outcome is fully certain.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "You hesitate to release what you have learned or built. You may hold tightly to roles, ideas, or impact because you are unsure others are ready, or unsure you are ready to let go. Growth remains centered on you."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "You want to launch others, but the pattern is uneven. You may share, delegate, or encourage occasionally, but follow-through is inconsistent. Others receive opportunities in moments, not through a reliable process."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "You are beginning to release others more intentionally. You provide encouragement, set goals, or start projects that extend beyond you. The release is promising, but it still needs clearer support and follow-through."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "You consistently launch people, ideas, and initiatives. You prepare others, release them with clarity, support their progress, and celebrate growth beyond your direct control. Your leadership creates movement in others."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Lagging",
+              "text": "Choose one person you can help move forward this month. Identify one responsibility, idea, or opportunity you have been holding too tightly. Release a small piece with clear expectations and support."
+            },
+            {
+              "value": 2,
+              "label": "Loose",
+              "text": "Give someone a real opportunity with enough support to make growth possible. Define the task, the desired result, the boundaries, and the check-in point. Launching is not abandonment; it is supported release."
+            },
+            {
+              "value": 3,
+              "label": "Lukewarm",
+              "text": "Stay close enough to coach the launch without taking the opportunity back. Ask what they are learning, what support they need, and what decision they plan to make next. Let them carry the work while you help them grow."
+            },
+            {
+              "value": 4,
+              "label": "Locked",
+              "text": "Build a repeatable launch pathway for someone ready for more responsibility. Name the opportunity, support, boundaries, follow-up date, and evidence of readiness for the next step. The pathway should be simple enough to use again with another person later. Launching matures when release includes structure and trust."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": {
+    "type": "threePartPattern",
+    "partIds": [
+      "looking-to-the-past",
+      "living-in-the-present",
+      "longing-for-a-better-future"
+    ],
+    "patterns": {
+      "L/L/L": {
+        "id": "l-test-l-l-l",
+        "pattern": "L/L/L",
+        "title": "Low in All Three (L/L/L): Out of Rhythm",
+        "metaphor": "Learning Clock Unwound",
+        "body": "Limitless Learning is not yet carrying you across past, present, and future. Reflection may be thin, present practice may be inconsistent, and future-focused growth may not yet be prepared for others. The learning clock is not broken, but the rhythm has not been established.",
+        "nextStep": "Move one Low part to Medium with a part score of 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestPart"
+      },
+      "L/L/M": {
+        "id": "l-test-l-l-m",
+        "pattern": "L/L/M",
+        "title": "Two Low, One Medium (L/L/M): Beginning to Rebuild",
+        "metaphor": "One Hand Beginning to Move",
+        "body": "One learning movement is beginning to work, but two remain too weak to create dependable growth across time. You may have one useful habit in place, yet the full pattern of looking back, living well now, and longing forward is not yet reliable.",
+        "nextStep": "Move one Low part to Medium with a part score of 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestPart"
+      },
+      "L/M/M": {
+        "id": "l-test-l-m-m",
+        "pattern": "L/M/M",
+        "title": "Two Medium, One Low (L/M/M): Learning with a Gap",
+        "metaphor": "Growth with a Missing Movement",
+        "body": "Learning is active, but one time dimension is being neglected. You may be reflecting without applying, practicing without remembering, or thinking about the future without building durable habits. The gap limits the full rhythm even though growth is already underway.",
+        "nextStep": "Move the Low part to Medium with a part score of 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowPart"
+      },
+      "M/M/M": {
+        "id": "l-test-m-m-m",
+        "pattern": "M/M/M",
+        "title": "Medium in All Three (M/M/M): Stable and Growing",
+        "metaphor": "Clockwork Forming",
+        "body": "Your learning pattern is real and promising. You are retrieving lessons, practicing growth, and thinking about future influence, but the rhythm still needs consistency under pressure. This is a stable middle position, not the final form of Limitless Learning.",
+        "nextStep": "Move one part to High with a part score of 14 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestPart"
+      },
+      "H/L/L": {
+        "id": "l-test-h-l-l",
+        "pattern": "H/L/L",
+        "title": "One High, Two Low (H/L/L): Bright but Unbalanced",
+        "metaphor": "One Strong Hand, Uneven Time",
+        "body": "One part of your learning is strong enough to notice, but it may be masking weakness in the other two. A strong past, present, or future habit cannot carry the entire rhythm alone. This result calls for balance, not more intensity in the already strong area.",
+        "nextStep": "Move one Low part to Medium with a part score of 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestPart"
+      },
+      "H/M/L": {
+        "id": "l-test-h-m-l",
+        "pattern": "H/M/L",
+        "title": "One High, One Medium, One Low (H/M/L): Stretched but Strained",
+        "metaphor": "Time Tension",
+        "body": "Your learning story contains strength, development, and vulnerability at the same time. The Low part is where learning is most likely to break down when life becomes busy or pressured. The High part shows what is possible; the Low part shows where attention is needed next.",
+        "nextStep": "Move the Low part to Medium with a part score of 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowPart"
+      },
+      "H/H/L": {
+        "id": "l-test-h-h-l",
+        "pattern": "H/H/L",
+        "title": "High in Two, Low in One (H/H/L): Strong with a Gap",
+        "metaphor": "Wisdom with an Unkept Window",
+        "body": "Two dimensions of learning are strong, but one neglected window of time limits the full result. The missing part keeps wisdom from becoming complete, practiced, and passed on. This is a strong profile with one clear vulnerability.",
+        "nextStep": "Move the Low part to Medium with a part score of 9 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowPart"
+      },
+      "H/M/M": {
+        "id": "l-test-h-m-m",
+        "pattern": "H/M/M",
+        "title": "One High, Two Medium (H/M/M): Steady but Fragmented",
+        "metaphor": "Strong Movement, Developing Rhythm",
+        "body": "This is a healthy learning pattern, but it is not fully formed. One part is mature while the other two are developing consistency, record, or transferability. The rhythm is steady enough to build from, but it still needs fuller integration.",
+        "nextStep": "Move one Medium part to High with a part score of 14 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowerMediumPart"
+      },
+      "H/H/M": {
+        "id": "l-test-h-h-m",
+        "pattern": "H/H/M",
+        "title": "High in Two, Medium in One (H/H/M): Nearly in Rhythm",
+        "metaphor": "Near Full Clockwork",
+        "body": "Your learning is strong across time. The remaining Medium part is not a failure; it is the next place where Limitless Learning can become more reliable, repeatable, and ready to multiply. You are close to a fully sequenced learning rhythm.",
+        "nextStep": "Move the remaining Medium part to High with a part score of 14 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "remainingMediumPart"
+      },
+      "H/H/H": {
+        "id": "l-test-h-h-h",
+        "pattern": "H/H/H",
+        "title": "High in All Three (H/H/H): Learning in Full Rhythm",
+        "metaphor": "Limitless Learning in Motion",
+        "body": "Past, present, and future learning are reinforcing one another. You remember with wisdom, practice with intention, and prepare what you know so others can grow from it. This is the strongest Limitless Learning profile, but it still requires review so the rhythm remains alive.",
+        "nextStep": "Keep all three parts in the High range with scores of 14 or higher. Work toward a score of 4 in every category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "all"
+      }
+    }
+  }
+}

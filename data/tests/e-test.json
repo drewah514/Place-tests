@@ -1,0 +1,1312 @@
+{
+  "id": "e-test",
+  "slug": "e-test",
+  "status": "ready",
+  "title": "E-Test: Expedient Evolution",
+  "documentTitle": "THE E-TEST",
+  "subtitle": "Expanding Leadership Capacity without Tearing the Strand",
+  "descriptor": "A leadership diagnostic for empowerment, experimentation, and edification.",
+  "intro": [
+    "The E-Test helps you reflect on whether growth can remain sustainable as responsibility expands. It looks at how you empower others, test and refine practices, and strengthen the leader carrying change."
+  ],
+  "scale": [
+    {
+      "value": 1,
+      "label": "Empty"
+    },
+    {
+      "value": 2,
+      "label": "Erratic"
+    },
+    {
+      "value": 3,
+      "label": "Energized"
+    },
+    {
+      "value": 4,
+      "label": "Expert"
+    }
+  ],
+  "instructions": [
+    "Complete each part by rating yourself in each category from 1 to 4 using the Scoring Descriptions. Choose the closest fit, not the ideal answer or the temporary exception. If two scores feel accurate, choose the lower score. Record each category score in the blank provided.",
+    "Transfer your scores to the scorecard for each part of the test. Add the total and mark the result as Low, Medium, or High using the score range provided.",
+    "Use your Low, Medium, or High marks to locate your Combined Result. This result shows how the major areas of the test are working together and helps identify your current PLACE.",
+    "Follow the Next Step listed in Your Combined Results. Then return to the Strengthening Your PLACE section for the category or categories identified and complete the action step that matches your current score.",
+    "Revisit the scoring categories after intentional practice. Look for visible evidence of growth, then continue strengthening one category at a time."
+  ],
+  "parts": [
+    {
+      "id": "empowerment",
+      "title": "PART I: EMPOWERMENT",
+      "shortTitle": "Empowerment",
+      "subtitle": "Developing expertise, elevating others, and embedding shared ownership",
+      "scorecardTitle": "PART I: EMPOWERMENT SCORECARD",
+      "maxScore": 28,
+      "ranges": [
+        {
+          "label": "Low",
+          "min": 7,
+          "max": 14
+        },
+        {
+          "label": "Medium",
+          "min": 15,
+          "max": 22
+        },
+        {
+          "label": "High",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "categories": [
+        {
+          "id": "equipping",
+          "partId": "empowerment",
+          "order": 1,
+          "name": "Equipping",
+          "prompt": "Are you developing usable expertise before extending responsibility?",
+          "body": "Equipping is developing usable expertise before extending responsibility. It includes learning, practicing, receiving feedback, knowing limits, and turning knowledge into support others can use. Strong equipping means having the right tools ready and knowing where to use them under strain.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You rely mainly on instinct, old experience, or last-minute problem solving. Important responsibilities reveal gaps that have not been addressed. Others may receive direction that is unclear, incomplete, or unsupported."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You seek learning when pressure makes the need obvious, but development is inconsistent. You may collect information without enough practice, feedback, or application. Knowledge is growing, but not yet dependable under strain."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are building expertise through study, practice, exposure, and feedback. You apply what you learn and recognize your limits more honestly. Some knowledge still needs to become easier to use or transfer in real conditions."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You develop and maintain tested expertise. You prepare before pressure, use knowledge with judgment, ask for help when others are stronger, and translate what you know into support others can use."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Name one responsibility where your current knowledge is not yet strong enough. Choose one resource, one person with stronger expertise, and one practice opportunity. Complete the first practice before trying to teach or transfer the work."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Protect one weekly development block for the next month. Use it to study, practice, and apply one skill tied to a real responsibility. End each block by recording what you can now use and what still needs evidence."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Test one developing skill under real conditions and ask for specific feedback. Compare what you intended with what the situation required. Revise your approach before extending greater responsibility to someone else."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Turn one area of tested expertise into clear steps someone else can follow. Document the judgment points, common errors, boundaries, and practice opportunities. Teach the steps, observe someone using them, and revise the process based on what helps the person improve."
+            }
+          ]
+        },
+        {
+          "id": "emotional-empathy",
+          "partId": "empowerment",
+          "order": 2,
+          "name": "Emotional Empathy",
+          "prompt": "Can you recognize and regulate emotional strain while remaining responsive to people?",
+          "body": "Emotional empathy is the ability to notice emotional strain in yourself and others while staying responsive and responsible. It does not mean absorbing every feeling or avoiding hard truth. Strong emotional empathy looks beneath outward composure and combines steadiness, care, honesty, and healthy boundaries.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You often miss your own emotional escalation or the emotional signals around you. Stress may leak through tone, withdrawal, urgency, or overcontrol. People may become guarded or unsure whether honesty is safe."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You notice emotion at times, but your response depends heavily on your own stress level. Some days you slow down and listen; other days you minimize, rescue, react, or avoid. Care is present, but uneven."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are identifying your reactions sooner and responding more thoughtfully to what others are carrying. You ask better questions and stay present longer. Pressure can still narrow your awareness or pull you into overinvolvement."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You bring dependable emotional steadiness to stretching situations. You manage your own reaction, notice human signals early, offer wise support, and keep empathy connected to truth, responsibility, and healthy boundaries."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Identify one situation that regularly changes your tone, pace, or presence. Before it happens again, name what you feel, what you fear, and what response would better serve the person and the work."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Use one pause practice during a recurring pressure point. Breathe, name your internal reaction, and ask one respectful question before solving or correcting. Record what changed in your response."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "In one difficult conversation, practice three movements: regulate your own response, reflect what you hear, and clarify the next responsible step. Regulate means slowing down your tone, body language, and reaction before you respond. Ask afterward whether the person felt understood without the standard becoming vague."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Model emotional steadiness in one stretching situation and teach the process afterward. Explain how you noticed strain, regulated your response, maintained boundaries, and kept care connected to responsibility."
+            }
+          ]
+        },
+        {
+          "id": "encouragement",
+          "partId": "empowerment",
+          "order": 3,
+          "name": "Encouragement",
+          "prompt": "Are you strengthening others with belief, affirmation, and timely support?",
+          "body": "Encouragement is specific support that strengthens people. It names effort, growth, character, and contribution so people understand what mattered and why. Strong encouragement is more than general praise; it helps people see emerging strength before they fully see it themselves.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Specific encouragement is rare or vague. People may contribute well without hearing what mattered, what strength they showed, or why their effort made a difference. Support is too thin to strengthen capacity."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You encourage when the moment is obvious, such as after a win or during a crisis. Some people receive support, while quieter contributors may wonder where they stand. Encouragement is sincere, but reactive."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are becoming more intentional with encouragement. Your words are more specific and timely, but the practice can still disappear when you are busy or when someone's contribution is less visible. Support is gaining strength."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You strengthen people consistently, specifically, and sincerely. You name effort, growth, character, and contribution in ways that build capacity. People know what they did well and what strength to keep developing."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Give one encouragement that names the action, the impact, and the strength behind it. Identify one person who contributed this week and send a specific note. Repeat this once per week for a month."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Make a list of quiet contributors who may need affirmation before they ask for it. Set a weekly reminder and rotate through the list. Encouragement becomes stronger when it reaches more than the most visible people."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Use encouragement to develop people, not just make them feel better. Say what they did, how it strengthened the work, and what capacity you want them to keep building. Track whether the encouragement helps growth continue."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Build encouragement into a repeatable pattern. Name the action, explain the impact, and identify the strength behind it. Encouragement matures when people know what they did well and how to keep growing."
+            }
+          ]
+        },
+        {
+          "id": "enablement",
+          "partId": "empowerment",
+          "order": 4,
+          "name": "Enablement",
+          "prompt": "Do you trust others with real responsibility and empower them to carry meaningful work?",
+          "body": "Enablement is trusting others with real responsibility and giving them enough structure to carry it well. It includes clear outcomes, defined expectations, boundaries, support, and room to decide. Strong enablement moves beyond assigning tasks and helps people grow through meaningful ownership.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You hold tightly to control or keep the most meaningful work centered on yourself. Others may receive tasks, but not real responsibility. Capacity remains too dependent on you."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You release work in pieces but hesitate to release ownership. People may do what they are told, but they are not trusted consistently to decide, solve problems, or learn from variation. Empowerment starts, then stalls."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are beginning to give people meaningful responsibility. Others are stepping forward more often, but you may still over-monitor, rescue too quickly, or become uneasy when their method differs from yours. Trust is growing."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You enable with both trust and structure. People understand the result, what they can decide, what boundaries must be honored, and what support is available. Responsibility grows beyond you without becoming unclear or unsupported."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Give someone real responsibility instead of only giving them help. Define the result, boundaries, resources, and debrief time. Do not hover while they work. Let responsibility begin to move beyond you."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Clarify what the person can decide, what must stay within agreed limits, and what support is available. Name why you struggle to release ownership, then put one current project’s ownership in writing."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Stay available while resisting the urge to take the work back. Explain what must stay fixed, what can vary, and when the person should return for support. Let variation become part of growth."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Use a capacity-building delegation plan before handing off meaningful work. Define the responsibility, decisions the person can make, boundaries, support, and follow-up date. After the handoff, review what the person learned, not only whether the task was finished."
+            }
+          ]
+        },
+        {
+          "id": "emergence",
+          "partId": "empowerment",
+          "order": 5,
+          "name": "Emergence",
+          "prompt": "Do you help others rise into opportunities they may not yet see?",
+          "body": "Emergence is helping hidden or early potential become visible. It means noticing strengths people may not yet see in themselves, naming those strengths, and creating fitting opportunities for growth. Strong emergence notices what is rising before strength is complete.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You rarely look beneath the surface for hidden capacity. Opportunities often go to the same visible or experienced people, while quieter emerging leaders remain unnoticed. Potential stays buried."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You recognize potential when it is obvious, but you do not have a consistent way to identify, encourage, or develop it. Emerging leaders may receive one chance and then little follow-up. Growth opportunities are uneven."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are beginning to notice hidden strengths and create smaller opportunities for people to rise. The practice is forming, but some emerging leaders still need clearer guidance, feedback, and next steps. Potential is beginning to surface."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You consistently help people emerge. You name specific strengths, create fitting opportunities, support early attempts, and build pathways where emerging leaders can gain experience without being abandoned."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Name one hidden strength in someone who may not yet see it. Tell them what you noticed and why it deserves attention. Then ask where they would like to grow."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Offer a small opportunity that lets potential become visible. Choose one emerging leader, give a manageable responsibility, provide preparation, debrief the effort, and name the next step."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Add enough support for the person to rise without removing the challenge. Invite them to co-lead, present, solve a defined problem, or carry a small initiative. Support them before and after the opportunity."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Create an opportunity ladder for one emerging leader. An opportunity ladder is a series of small chances that help someone grow toward larger responsibility. Name the first small opportunity, the support needed, the next possible step, and the evidence that would show readiness for more. Emergence matures when hidden potential receives a pathway."
+            }
+          ]
+        },
+        {
+          "id": "engagement",
+          "partId": "empowerment",
+          "order": 6,
+          "name": "Engagement",
+          "prompt": "Do you stay close enough to reinforce ownership without reclaiming it?",
+          "body": "Engagement is staying connected after responsibility has been entrusted to someone else. It means observing, asking questions, offering support, and reinforcing ownership without hovering or taking the work back. Strong engagement keeps empowerment from becoming abandonment, control, or isolated activity.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "After releasing work, you tend either to disappear or to take it back at the first sign of difficulty. People receive little dependable reinforcement and may wonder whether they truly own the responsibility."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You swing between hovering and distance. Check-ins may feel like control, or support may arrive only after problems have grown. Ownership remains fragile because your presence is unpredictable."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are building a more consistent rhythm of observation, questions, and support. People increasingly retain ownership, though you may still rescue too quickly when methods differ from yours or early mistakes appear."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You remain invested without becoming the center of every action. You review evidence, ask questions that strengthen judgment, provide the right level of support, and leave responsibility with the person trusted to carry it."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Choose one responsibility you have released and define the next check-in before disappearing or taking it back. Ask what the person understands, what support is needed, and what evidence will show progress."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Create a predictable check-in rhythm for one responsibility you have entrusted to someone else. Use the check-ins to review evidence, ask questions, and offer support. Do not rewrite the person’s method unless safety, ethics, or the agreed outcome requires it."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "At the next sign of difficulty, replace rescue with three questions: What are you noticing? What options have you considered? What support would help you decide? Review whether ownership stayed with the person."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Teach another leader how to stay involved without taking the work back. Model one review conversation, explain how you decided the right amount of support, and ask the person carrying the responsibility what kind of presence helped them most. The right amount of support helps the person keep ownership without feeling abandoned."
+            }
+          ]
+        },
+        {
+          "id": "ensemble",
+          "partId": "empowerment",
+          "order": 7,
+          "name": "Ensemble",
+          "prompt": "Do you harmonize strengths and differences within the team?",
+          "body": "Ensemble is coordinated contribution among different strengths. It helps a team understand roles, value differences, communicate clearly, and work together without needing one person to carry everything. Strong ensemble turns distinct parts into one shared contribution.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You tend to operate independently or prioritize control over collaboration. Team members may feel unheard, unsure where they fit, or hesitant to bring their full contribution. The group's strengths are underused."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You collaborate when the situation requires it, but the pattern is uneven. Roles may be unclear, voices may compete, or the group may struggle to work as a coordinated whole. Teamwork depends too much on the moment."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are learning to coordinate strengths more intentionally. You recognize your contribution and are beginning to connect it with others. Role confusion or uneven communication can still create friction."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You help the team function as an ensemble. Strengths are named, roles are understood, communication is practiced, and differences strengthen the work instead of dividing it."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Identify the strengths in the group before assigning the work. Join one project where you are not the lead. Listen first, name how others contribute, and find one way to strengthen the work without taking over."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Adjust roles so differences support the whole instead of creating friction. Ask teammates, “What is one way my role could better support yours this week?” Use the answers to clarify contribution."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Debrief one team effort by naming what each person contributed to the outcome. Identify where strengths worked together and where roles were unclear. Use the insight to assign future work more intentionally."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Lead a team debrief that names contribution, coordination, and needed adjustments. Identify how different strengths can work together next time. Ensemble matures when the group harmonizes strengths instead of depending on one leader."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experimentation",
+      "title": "PART II: EXPERIMENTATION",
+      "shortTitle": "Experimentation",
+      "subtitle": "Evaluating, refining, and innovating without fragmentation",
+      "scorecardTitle": "PART II: EXPERIMENTATION SCORECARD",
+      "maxScore": 28,
+      "ranges": [
+        {
+          "label": "Low",
+          "min": 7,
+          "max": 14
+        },
+        {
+          "label": "Medium",
+          "min": 15,
+          "max": 22
+        },
+        {
+          "label": "High",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "categories": [
+        {
+          "id": "embrace-edges",
+          "partId": "experimentation",
+          "order": 1,
+          "name": "Embrace Edges",
+          "prompt": "Do you pursue new possibilities beyond comfort with wisdom and intention?",
+          "body": "Embracing edges means approaching the boundary of current comfort or capacity with wisdom. It is not chasing risk for its own sake. Strong edge work notices where a workaround, strain, or familiar method needs examination and helps leaders stretch responsibly without overextending people or the mission.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You avoid challenge, uncertainty, or unfamiliar possibility. Existing routines remain in place even when they are no longer effective. Fear of strain keeps growth contained."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You move toward the edge only in bursts, often because pressure forces the issue. Some risks are taken, but they may feel impulsive, emotional, or unsupported. Stretch happens, but without enough wisdom."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are beginning to recognize where the edge is and take meaningful steps toward it. Hesitation, second-guessing, or uneven preparation still slows expansion. You are learning to stretch with more intention."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You approach edges with maturity. You test new possibilities, learn from attempts that do not work, and help others distinguish healthy stretch from reckless strain."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Name one edge where comfort has kept you enclosed. Take one safe step this week that exposes you to a new possibility, conversation, tool, or method. Do not make a reckless leap. Begin with wise stretch."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Use a simple filter to decide which edge is worth approaching now. Ask what need is pressing, what risk is reasonable, what support is available, and what learning would make the stretch worthwhile."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Run one small experiment at the edge instead of making a reckless leap. Define the risk, support, time limit, and evidence you will review afterward. Let the edge teach you before you expand further."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Build debrief questions that help people learn from expansion without overextension. Ask what edge was approached, what was learned, what should be repeated, and what warning sign should be respected next time."
+            }
+          ]
+        },
+        {
+          "id": "exploration",
+          "partId": "experimentation",
+          "order": 2,
+          "name": "Exploration",
+          "prompt": "Do you remain open to new ideas, methods, or opportunities?",
+          "body": "Exploration is focused discovery of new ideas, methods, models, or opportunities. It keeps leaders from being trapped by what has always been done. Strong exploration uses structured questions to open the next door, test possibilities, and connect discovery to real needs.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You rarely seek new ideas, models, or experiences. Familiar methods dominate, and unfamiliar possibilities may be dismissed before they are understood. Discovery is limited."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You explore when a problem becomes frustrating or a new idea feels exciting, but the search fades quickly. Interesting possibilities may be collected without being organized, tested, or applied. Curiosity is scattered."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are exploring through reading, observation, questions, visits, conversations, or research. The practice is growing, but it still needs focus so discovery becomes usable rather than scattered."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You explore with purpose and discipline. You scan broadly, sort wisely, connect ideas to current needs, and invite others into discovery so exploration strengthens the whole work."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Test one new idea in a low-risk way before dismissing it. Choose one “this is how we do it” area and write five “what if” questions. Pursue one answer through a conversation, example, article, or visit."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Schedule a short learning scan so new options are not ignored by habit. Set aside thirty minutes each week to explore outside your normal sources. Capture one insight and one possible use."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Compare one new method with your current method using clear evidence. Bring a question instead of an answer to your next meeting and let the group generate options before narrowing to a decision."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Explore one new idea with curiosity and structure. Define the question, evidence needed, risk level, and time limit. Exploration matures when new possibilities are examined with discipline rather than excitement alone."
+            }
+          ]
+        },
+        {
+          "id": "encounter",
+          "partId": "experimentation",
+          "order": 3,
+          "name": "Encounter",
+          "prompt": "Are you testing ideas and methods in real conditions long enough to learn from evidence?",
+          "body": "Encounter is testing an idea or method in real conditions long enough to learn from evidence. It reveals what discussion alone cannot show, such as strain, assumptions, usefulness, and unintended effects. Strong encounter helps leaders learn what something becomes before making a change permanent.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Ideas are adopted or rejected mostly through preference, theory, or pressure. Little is tested in real conditions. Decisions are made without enough evidence about what actually works."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You run occasional pilots or trials, but the purpose, evidence, or check-in point is unclear. A loud reaction can outweigh the learning the test was meant to produce. Testing happens, but learning is weak."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are using limited trials and gathering more evidence. You are learning to distinguish a weak idea from a weak first attempt. The review process is becoming more disciplined."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You test ideas with clear purpose and proportion. You define what is being tested, where it will be tested, what evidence matters, and when the findings will guide the next decision."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Choose one untested assumption in a current method. Design the smallest safe trial that could reveal whether the assumption is true. Let real conditions teach what discussion alone cannot show."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Before the next pilot, write the question being tested, the people affected, the evidence you will collect, and the review date. This keeps reaction from replacing learning."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Review one recent trial with the people closest to it. Separate implementation problems from evidence about the underlying idea. Then name the next refinement before deciding whether to continue, change, or stop."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Build a reusable experiment process for your team. Include what will be tested, safeguards, evidence, feedback source, review date, and final decision point. Use the process until the team can name what was tested, what was learned, and what decision comes next."
+            }
+          ]
+        },
+        {
+          "id": "eliminate",
+          "partId": "experimentation",
+          "order": 4,
+          "name": "Eliminate",
+          "prompt": "Do you remove what is no longer useful, effective, or fitting?",
+          "body": "Eliminate means removing what no longer strengthens the work. This may include outdated tasks, habits, meetings, tools, or commitments. Strong elimination is disciplined release, not failure; it restores capacity and creates room for what matters now.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You rarely remove anything, even when a process, meeting, habit, or commitment no longer serves the work. Ineffective practices remain because of fear, guilt, routine, or avoidance. Capacity stays crowded."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You eliminate reactively, often during crisis or after frustration has built too high. Subtraction may feel emotional, abrupt, or temporary because the root issue was not examined. Removal brings relief, but not always clarity."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are practicing healthier elimination. A few obstacles have been removed, but letting go may still require too much pressure or approval. You are learning to create room for what matters more."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You eliminate with wisdom and purpose. You regularly examine what should continue, what should be redesigned, and what should be released. Subtraction protects people and creates room for better work."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Remove one low-value task that drains time without strengthening the work. Ask why it still exists. If the answer is habit, fear, or guilt, decide whether to release it, redesign it, or test a smaller version."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Name one outdated habit, tool, meeting, or process that needs to be reduced or stopped. Decide what capacity should be restored by removing it. Elimination should create room, not just relief."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Create a sunset plan for something that no longer fits the work ahead. Explain what will stop, when it will stop, what will replace it if needed, and how people will be supported through the change."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Document one thing you removed, why it needed to go, and what capacity it restored. Weigh cost, strain, usefulness, and impact before making the removal. Elimination matures when subtraction protects people and creates room for better work."
+            }
+          ]
+        },
+        {
+          "id": "enhancement",
+          "partId": "experimentation",
+          "order": 5,
+          "name": "Enhancement",
+          "prompt": "Are you strengthening what already works instead of discarding it unnecessarily?",
+          "body": "Enhancement means improving something that still has value. Instead of replacing a working practice too quickly, enhancement strengthens its design, access, support, timing, or repeatability. Strong enhancement protects what is good while making it easier and more effective to use.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Working practices are often neglected until they weaken, or they are replaced simply because something new appears. Proven value is not protected. Useful practices may be lost or allowed to decline."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You improve what works in scattered ways. Refinements depend on individual effort and are not consistently documented, supported, or shared. Good improvements may not last."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are identifying high-value practices and improving the conditions around them. Some enhancements are becoming repeatable, though they may not yet be embedded across the environment. What works is being strengthened more intentionally."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You protect the value of proven work while improving design, access, support, and repeatability. Enhancements are based on evidence, communicated clearly, and reviewed to confirm that they actually add value."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Name one practice that still works but has become harder to use. Improve one condition around it instead of replacing the whole practice. Strengthen what has value before discarding it."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Ask the people who use a strong process where friction is highest. Choose one refinement and test whether it makes the value easier to access. Improvement should help the practice work better, not merely look newer."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Document one successful enhancement. Write what was preserved, what changed, what evidence improved, and what still needs support. This helps improvement become repeatable."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Create an enhancement review for one established practice. Identify what must be protected, what creates friction, who will improve it, and how success will be checked. Use the review to increase capacity without losing what already makes the practice valuable."
+            }
+          ]
+        },
+        {
+          "id": "exchange",
+          "partId": "experimentation",
+          "order": 6,
+          "name": "Exchange",
+          "prompt": "Do you replace outdated ideas, tools, or strategies with better alternatives?",
+          "body": "Exchange means replacing something outdated with something better. It is different from enhancement because the old method no longer fits well enough to keep improving. Strong exchange honors what served a past season while helping people adopt a better option for the work ahead.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You resist replacing familiar tools, habits, or beliefs even when they no longer work well. Rigidity frustrates people and keeps the work tied to outdated methods. The old remains because it is familiar."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You make exchanges inconsistently. At times you move too quickly toward something new; at other times you defend the old too long. Replacement happens, but without enough comparison or support."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are learning to replace outdated methods with better alternatives. You are more open to better options, but loyalty to the old, fear of consequences, or incomplete comparison can still delay the exchange. The trade-up is becoming more intentional."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You exchange thoughtfully. You weigh cost, value, fit, timing, and impact, then lead the transition with enough explanation and support for people to adopt what is better."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Identify one outdated practice that needs a better replacement, not just removal. Ask, “If we were starting today, would we still choose this?” If the answer is no, identify one alternative to test."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Test one alternative before fully replacing the old method. Compare the current method and the possible replacement using fit, cost, ease, and impact. Do not defend the old too long or chase the new too quickly."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Compare the old and new approach using results, fit, and sustainability. Ask people closest to the work what should be swapped for something better. Define success before making the exchange permanent."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Build clear exchange criteria before replacing a practice, tool, or strategy. Name what the old method no longer provides, what the new option must improve, what support people need, and how the transition will be reviewed. Confirm that the replacement works better and people know how to use it."
+            }
+          ]
+        },
+        {
+          "id": "enactment",
+          "partId": "experimentation",
+          "order": 7,
+          "name": "Enactment",
+          "prompt": "Are you embedding proven changes into repeatable practice and the environment?",
+          "body": "Enactment means embedding a proven change into regular practice. It clarifies who owns the change, what support is needed, how people will learn it, and how it will be reviewed. Strong enactment keeps good decisions from fading after the announcement.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Decisions are announced without clear ownership, support, or follow-through. Changes fade quickly or remain dependent on the leader who introduced them. Announcements do not become normal practice."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You follow through on some changes, but reinforcement is inconsistent. People may understand the idea without knowing the new practice, responsibility, or check-in point. Implementation is uneven."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are translating proven changes into roles, routines, communication, and accountability. The practice is visible, but it still needs repetition before it can survive when leadership attention moves elsewhere."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Enactment is embedded. People know what changed, why it matters, who owns each part, what support exists, and how the practice will be reviewed. The environment can carry the change without constant rescue."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Choose one approved change that has not become practice. Name the owner, first action, support needed, and date when evidence will be reviewed. A change is not enacted until someone knows how to carry it."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Rewrite one vague implementation plan as a sequence of visible responsibilities. Confirm that every handoff has an owner and a time. This helps the change move from announcement to action."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Observe one enacted change after initial attention has faded. Ask what is holding, what is reverting, and what reinforcement the environment still needs. Strengthen the support before the practice fades."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Build an enactment map for one proven change. Include purpose, ownership, training, resources, communication, measures, review, and transfer. The change is enacted when people can continue the practice without constant reminders or rescue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edification",
+      "title": "PART III: EDIFICATION",
+      "shortTitle": "Edification",
+      "subtitle": "Strengthening body, mind, and spirit for sustainable evolution",
+      "scorecardTitle": "PART III: EDIFICATION SCORECARD",
+      "maxScore": 28,
+      "ranges": [
+        {
+          "label": "Low",
+          "min": 7,
+          "max": 14
+        },
+        {
+          "label": "Medium",
+          "min": 15,
+          "max": 22
+        },
+        {
+          "label": "High",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "categories": [
+        {
+          "id": "effort",
+          "partId": "edification",
+          "order": 1,
+          "name": "Effort",
+          "prompt": "Do you show up consistently with energy, discipline, and contribution?",
+          "body": "Effort is steady, meaningful contribution. It is not overwork or constant intensity. Strong effort means showing up with discipline, energy, and attention for the work that matters most while protecting the conditions that make contribution sustainable.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Your effort is inconsistent, distracted, or depleted. Important work may be delayed, half-finished, or avoided. Others may wonder whether they can depend on your contribution."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Your effort rises and falls with emotion, urgency, or external pressure. You may push hard for a short time, then withdraw, crash, or lose focus. Progress is fragile because contribution is uneven."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are showing up more regularly and building habits that sustain contribution. Fatigue, competing demands, or weak boundaries can still reduce quality and consistency. Effort is gaining strength."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You lead with steady, sustainable effort. You regulate energy, protect meaningful work, complete responsibilities, and model contribution that strengthens rather than exhausts."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Make one meaningful contribution before reacting to the rest of the day. Identify the most important contribution you can make and block thirty to sixty minutes for it. Complete that work before the day becomes scattered."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Choose a small effort habit that can hold even when motivation is low. Repeat it daily for two weeks. Replace short bursts of intensity with steady contribution."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Track your energy for one week so your strongest work happens during your strongest window. Notice peak times, drain points, and distractions. Redesign one part of your day around your best contribution."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Model sustainable effort by showing how you prepare, protect energy, and finish responsibilities without turning contribution into burnout. Effort matures when your example helps others contribute consistently without overextending."
+            }
+          ]
+        },
+        {
+          "id": "exertion",
+          "partId": "edification",
+          "order": 2,
+          "name": "Exertion",
+          "prompt": "Do you stretch beyond comfort with strength and perseverance?",
+          "body": "Exertion is effort under load. It means stretching beyond comfort when growth requires more strength, focus, or perseverance. Strong exertion applies pressure wisely and includes recovery so stretch builds capacity instead of harm.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You avoid discomfort and retreat quickly when a task becomes difficult. Challenges can lead to delay, frustration, or missed strengthening opportunities. Capacity remains underdeveloped because stretch is avoided."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You exert yourself inconsistently. You may sprint in crisis and crash afterward, or push hard in one area while avoiding another. Stretch happens, but not with a healthy rhythm."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are learning to stretch with purpose. Capacity is growing, and you can stay with harder work longer. Fear, fatigue, or lack of structure can still weaken the push."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You exert wisely. You apply effort under load with discipline, recover appropriately, and help others understand the difference between healthy stretch and harmful overextension."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Choose one difficult task that requires more strength than your normal routine. Complete the next meaningful step without shortcuts. Practice staying with hard work long enough to build strength."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Plan both the stretch and the recovery before you push harder. Track when you overdo it and when you shut down. Replace all-or-nothing reactions with one consistent exertion practice you can repeat safely."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Increase the load gradually so capacity grows without unnecessary strain. Choose one meaningful stretch goal for thirty days and define the support, limits, and recovery practices that will keep exertion productive."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Plan one demanding task by naming the stretch, the support, and the recovery before the work begins. Afterward, review what built capacity and what created strain. Exertion matures through appropriate resistance, not harmful overextension."
+            }
+          ]
+        },
+        {
+          "id": "endurance",
+          "partId": "edification",
+          "order": 3,
+          "name": "Endurance",
+          "prompt": "Do you remain steady when the work is long or difficult?",
+          "body": "Endurance is sustained strength over time. It helps leaders continue when work becomes long, repetitive, slow, or difficult. Strong endurance uses structure, support, and faithful next steps to keep meaningful work moving when motivation fades.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You lose strength quickly when the work becomes long, repetitive, or difficult. Long-term commitments feel overwhelming, and discouragement can derail follow-through. Continuing is hard when motivation fades."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You endure in some areas but abandon others. Continuation depends too much on inspiration, affirmation, or visible progress. Consistency is fragile when the work becomes slow or unseen."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are building endurance. You value long-term strengthening and stay with important work longer. Delay, fatigue, or discouragement can still make your strength waver."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You lead with sustained strength. You keep carrying meaningful work when conditions are difficult and help others remain engaged when they are tempted to quit. Endurance is supported by structure, not willpower alone."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Choose one long commitment and decide how you will continue when motivation fades. Take one small next step this week and write why continuation still matters."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Create a continuation plan for work that usually wears you down. Name your quitting triggers and choose a reset practice, reminder, support person, or small next step for low-motivation moments."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Track progress over time so delay does not convince you nothing is happening. Choose one long-haul habit and commit to it for thirty days. Record what sustained consistency produces in you and in the work."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Create a continuation plan for one long stretch of work. Name the next faithful step, the support needed, and the reminder that keeps you from quitting too soon. Endurance matures when long-term strength has structure."
+            }
+          ]
+        },
+        {
+          "id": "elasticity",
+          "partId": "edification",
+          "order": 4,
+          "name": "Elasticity",
+          "prompt": "Do you recover from stress with flexibility and strength?",
+          "body": "Elasticity is the ability to stretch, bend, recover, and remain usable after stress. It helps leaders respond to disruption without becoming rigid or losing core commitments. Strong elasticity absorbs strain without tearing identity, purpose, or relationships.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Setbacks or changes derail you for too long. Stress may leave you overwhelmed, defensive, rigid, or unable to recover focus. You have difficulty stretching and returning to form."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Your recovery is unpredictable. Sometimes you bounce back quickly; other times you spiral, withdraw, or become rigid. Others may not know how to move with you through disruption."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are building the ability to stretch and recover more quickly. Healthy tools are forming, but emotional dips, change fatigue, or unexpected pressure can still weaken your response. Recovery is improving."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You remain flexible and resilient under pressure. You stretch without losing your core commitments, reset after strain, and help others stretch, recover, and continue."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Name one setback and the recovery pattern it usually produces in you. Identify one stress response that no longer serves you and replace it with a pause practice such as prayer, journaling, breathing, walking, or writing the next step."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Build a reset plan for moments when stress stretches you beyond comfort. Track your bounce-back time after a disruption and notice what helps recovery or prolongs strain. Prepare support before the next disruption."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Practice recovering after small disruptions before major strain arrives. Use a reset routine during ordinary stress so recovery becomes familiar. Elasticity grows when recovery is practiced, not only desired."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Stress-test one current responsibility by naming where flexibility is needed and where identity or purpose must not bend. After the stretch, review what held well and what felt close to tearing."
+            }
+          ]
+        },
+        {
+          "id": "equilibrium",
+          "partId": "edification",
+          "order": 5,
+          "name": "Equilibrium",
+          "prompt": "Do you return to emotional, mental, and spiritual balance after disruption?",
+          "body": "Equilibrium is the ability to return to emotional, mental, and spiritual balance after disruption. It does not mean pressure never affects you. It means you can process what happened, reset your response, and regain steadiness before reaction controls your leadership.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You struggle to regain balance after frustration, conflict, or disappointment. The disruption lingers and affects your mood, thinking, relationships, or decisions. Reaction continues after the moment has passed."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You return to balance at times, but not predictably. Others may be unsure which version of you they will experience when pressure rises or expectations are unmet. Stability is inconsistent."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are identifying triggers and returning to balance more quickly. You still get knocked off center, but you recognize it sooner and choose recovery more often. Balance is becoming a practiced response."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You reset with maturity and help bring balance into difficult spaces. You process conflict and fatigue without letting them govern your response. You also help others return to stability."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Identify the trigger that most often knocks you out of balance. After your next frustration, pause and ask what you are still carrying. Step away, name the feeling, and separate your next response from your first reaction."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Use one reset routine when frustration, conflict, or fatigue starts to take over. Choose journaling, walking, prayer, breathing, or stillness. Use it every time internal balance feels off for the next two weeks."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Build a regular balance review so disruption does not stay in control. Ask someone you trust how you show up when you are off balance. Use their perspective to design one stronger recovery practice."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Review one high-pressure week and identify what kept you balanced, what pulled you off-center, and what stabilizer needs strengthening. Equilibrium matures when steadiness is actively maintained instead of accidentally preserved."
+            }
+          ]
+        },
+        {
+          "id": "enlightenment",
+          "partId": "edification",
+          "order": 6,
+          "name": "Enlightenment",
+          "prompt": "Do you draw wisdom from a source beyond yourself?",
+          "body": "Enlightenment is drawing wisdom from a source beyond yourself. It may involve prayer, Scripture, spiritual listening, wise counsel, or truth that challenges personal instinct. Strong enlightenment keeps leadership from becoming self-reliant and helps insight become usable direction.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "You lead mostly from your own logic, instinct, or external input. Prayer, Scripture, spiritual listening, or wise counsel are often neglected. Decisions depend too heavily on personal capacity alone."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You seek spiritual wisdom inconsistently, often during crisis but not in ordinary leadership practice. Insight may come in moments, but it fades because there is not yet a steady place for it. Direction is occasional."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are returning to spiritual insight more intentionally. You create space to listen, pray, and examine decisions through deeper truth. Consistency is developing, but still needs reinforcement."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You lead from a reinforced spiritual center. You listen, pray, seek counsel, and test decisions against truth beyond circumstance. Insight becomes usable wisdom for how you lead."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Schedule one quiet space to seek wisdom beyond your own instinct. Ask, “What do You want me to see that I am missing?” Write down what surfaces and revisit it before your next decision."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Use one spiritual question before making a decision under pressure. Ask what truth, Scripture, prayer, or wise counsel should shape the next step. Do not wait until crisis to seek direction."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Bring Scripture, prayer, and wise counsel into one real decision this week. Pause long enough to ask what truth should shape your pace, motive, and response. Let insight guide action."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Turn one insight into a decision-making guide. Name what you now understand, what changed because of it, and how it should shape future choices. Enlightenment matures when insight becomes usable wisdom."
+            }
+          ]
+        },
+        {
+          "id": "essence",
+          "partId": "edification",
+          "order": 7,
+          "name": "Essence",
+          "prompt": "Do you lead from true identity rather than performance?",
+          "body": "Essence is leading from true identity rather than performance, title, applause, or outcomes. It helps you remember who you are when results change or pressure rises. Strong essence protects what is central so growth strengthens identity instead of replacing it.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Your identity is overly tied to performance, perception, or outcomes. When results falter, your sense of worth becomes unstable. There is little separation between what you do and who you are."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "You sometimes lead from secure identity, but pressure pulls you back into striving. Worth rises and falls with validation, criticism, productivity, or visible success. Security is present, but easily shaken."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "You are reconnecting with who you are beyond the work. You are learning to separate value from performance, though the urge to prove, impress, or defend yourself still appears. Identity is strengthening."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "You lead from reinforced identity. Praise and criticism do not easily distort you, and your grounded sense of self helps others discover who they are beyond role, output, or recognition."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Empty",
+              "text": "Write one sentence about who you are apart from title, applause, output, or recognition. Ask where your worth has become tangled with performance. Be honest about what feels unstable when results change."
+            },
+            {
+              "value": 2,
+              "label": "Erratic",
+              "text": "Notice where your worth rises or falls with performance. Name when you feel most secure and when you forget who you are. Write a visible reminder, such as “I am not my results,” and return to it before high-pressure moments."
+            },
+            {
+              "value": 3,
+              "label": "Energized",
+              "text": "Practice one truth about your identity when criticism or pressure tries to redefine you. Make one decision this week from identity rather than obligation, fear, or performance pressure."
+            },
+            {
+              "value": 4,
+              "label": "Expert",
+              "text": "Name one non-negotiable that must remain intact while growth continues. Review a current change and identify what can evolve, what must be protected, and a warning sign that pressure is pulling you away from who you are and what must remain true. Essence matures when growth strengthens what is central instead of replacing it."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": {
+    "type": "threePartPattern",
+    "partIds": [
+      "empowerment",
+      "experimentation",
+      "edification"
+    ],
+    "patterns": {
+      "L/L/L": {
+        "id": "e-test-l-l-l",
+        "pattern": "L/L/L",
+        "title": "Low in All Three (L/L/L): Running on Empty",
+        "metaphor": "Strand Under Strain",
+        "body": "Expedient Evolution is not yet being sustained across capacity, refinement, and reinforcement. Empowerment may be too thin for others to carry meaningful responsibility, Experimentation may be reactive rather than disciplined, and Edification may not be strong enough to protect the leader or the people carrying the work. The strand is not broken, but it is under strain because all three threads need attention before transformation can hold weight.",
+        "nextStep": "Move one Low part to Medium with a part score of 15 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestPart"
+      },
+      "L/L/M": {
+        "id": "e-test-l-l-m",
+        "pattern": "L/L/M",
+        "title": "Two Low, One Medium (L/L/M): Beginning to Rebuild",
+        "metaphor": "One Thread Beginning to Hold",
+        "body": "One part of Expedient Evolution is beginning to develop, but two parts remain too weak to make the full strand dependable. You may have one useful pattern of support, testing, or renewal in place, yet the overall weave is still vulnerable under pressure. This is a rebuilding stage. The goal is not to stretch the strand further, but to strengthen the parts that are not yet able to carry shared responsibility, responsible refinement, or sustainable endurance.",
+        "nextStep": "Move one Low part to Medium with a part score of 15 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestPart"
+      },
+      "L/M/M": {
+        "id": "e-test-l-m-m",
+        "pattern": "L/M/M",
+        "title": "Two Medium, One Low (L/M/M): Evolving with a Gap",
+        "metaphor": "Woven with a Weak Strand",
+        "body": "Expedient Evolution is underway, but one thread is being neglected or underdeveloped. You may be empowering people and testing improvements without enough personal reinforcement. You may be refining systems while still holding too much responsibility yourself. Or you may be personally strong while the people or processes around you are not yet being developed. The gap limits sustainability even though progress is already visible.",
+        "nextStep": "Move the Low part to Medium with a part score of 15 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowPart"
+      },
+      "M/M/M": {
+        "id": "e-test-m-m-m",
+        "pattern": "M/M/M",
+        "title": "Medium in All Three (M/M/M): Stable and Growing",
+        "metaphor": "Evolution Taking Shape",
+        "body": "Your Expedient Evolution pattern is real and promising. Capacity is developing, improvement is being tested, and reinforcement is beginning to protect the people and the work. This is a stable middle position, not the final form of sustainable transformation. The strand is beginning to hold, but it still needs durability under heavier pressure, clearer transfer beyond one leader, and stronger evidence that growth can continue without erosion.",
+        "nextStep": "Move one part to High with a part score of 23 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestPart"
+      },
+      "H/L/L": {
+        "id": "e-test-h-l-l",
+        "pattern": "H/L/L",
+        "title": "One High, Two Low (H/L/L): Strong but Overextended",
+        "metaphor": "One Strong Thread, Fraying Weave",
+        "body": "One part of your Expedient Evolution is strong enough to notice, but it may be carrying too much weight for the whole strand. Strong Empowerment cannot replace disciplined Experimentation and personal Edification. Strong Experimentation cannot replace people development and endurance. Strong Edification cannot replace shared capacity and responsible refinement. This result calls for balance, not more intensity in the already strong area.",
+        "nextStep": "Move one Low part to Medium with a part score of 15 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestPart"
+      },
+      "H/M/L": {
+        "id": "e-test-h-m-l",
+        "pattern": "H/M/L",
+        "title": "One High, One Medium, One Low (H/M/L): Stretched but Strained",
+        "metaphor": "Uneven Expansion",
+        "body": "Your evolution story contains strength, development, and vulnerability at the same time. The High Part shows what is possible. The Medium Part shows where growth is forming. The Low Part shows where the strand is most likely to tear when pressure increases. This profile may look stronger than it feels because one mature thread can hide the strain of the weakest one. Sustainable evolution requires the Low Part to be reinforced before the whole pattern is stretched further.",
+        "nextStep": "Move the Low part to Medium with a part score of 15 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowPart"
+      },
+      "H/H/L": {
+        "id": "e-test-h-h-l",
+        "pattern": "H/H/L",
+        "title": "High in Two, Low in One (H/H/L): Strong with a Gap",
+        "metaphor": "Reinforcement Gap",
+        "body": "Two parts of Expedient Evolution are strong, but one neglected thread limits the full result. The missing part may create hidden dependence on one leader, unfinished refinement in the work, or depletion in the people carrying the change. This is a strong profile with one clear vulnerability. The danger is assuming the two High areas can compensate indefinitely for the Low one. They cannot. The strand needs all three threads to hold together.",
+        "nextStep": "Move the Low part to Medium with a part score of 15 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowPart"
+      },
+      "H/M/M": {
+        "id": "e-test-h-m-m",
+        "pattern": "H/M/M",
+        "title": "One High, Two Medium (H/M/M): Steady but Fragmented",
+        "metaphor": "Strong Thread, Developing Weave",
+        "body": "This is a healthy Expedient Evolution pattern, but it is not fully reinforced. One part is mature while the other two are developing consistency, durability, or transferability. The strand is steady enough to build from, but the weave still needs fuller integration so capacity, refinement, and reinforcement work together instead of depending on one strong area to lead the whole pattern.",
+        "nextStep": "Move one Medium part to High with a part score of 23 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowerMediumPart"
+      },
+      "H/H/M": {
+        "id": "e-test-h-h-m",
+        "pattern": "H/H/M",
+        "title": "High in Two, Medium in One (H/H/M): Nearly Reinforced",
+        "metaphor": "Near Full Weave",
+        "body": "Expedient Evolution is strong and increasingly sustainable. Two threads are mature, and the remaining Medium Part is not a failure; it is the next place where growth can become more reliable, transferable, and durable. You are close to a fully reinforced pattern where people gain capacity, practices are refined through evidence, and the leader remains strengthened enough to keep evolving without tearing the strand.",
+        "nextStep": "Move the remaining Medium part to High with a part score of 23 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "remainingMediumPart"
+      },
+      "H/H/H": {
+        "id": "e-test-h-h-h",
+        "pattern": "H/H/H",
+        "title": "High in All Three (H/H/H): Woven and Maturing",
+        "metaphor": "Expedient Evolution in Motion",
+        "body": "Empowerment, Experimentation, and Edification are reinforcing one another. People are gaining capacity, the work is being tested and refined, and the leader is strong enough to keep growing without eroding identity, endurance, or shared ownership. This is the strongest Expedient Evolution profile, but it is not a finish line. The work now is to keep the strand strong, transferable, and reproducible through changing seasons.",
+        "nextStep": "Keep all three parts in the High range with scores of 23 or higher. Work toward a score of 4 in every category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "all"
+      }
+    }
+  }
+}
