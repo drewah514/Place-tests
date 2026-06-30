@@ -1,0 +1,653 @@
+{
+  "id": "c-test",
+  "slug": "c-test",
+  "status": "ready",
+  "title": "C-Test: Confident Culture",
+  "documentTitle": "THE C-TEST",
+  "subtitle": "Cultivating a Confident Culture in Leadership",
+  "descriptor": "A leadership diagnostic for credibility, connection, and shared cultural ownership",
+  "intro": [
+    "The C-Test helps you reflect on the culture people experience around your leadership. It looks at the trust, clarity, conduct, connection, and shared ownership that make confidence repeatable."
+  ],
+  "scale": [
+    {
+      "value": 1,
+      "label": "Collapsed"
+    },
+    {
+      "value": 2,
+      "label": "Conflicted"
+    },
+    {
+      "value": 3,
+      "label": "Coasting"
+    },
+    {
+      "value": 4,
+      "label": "Constructive"
+    }
+  ],
+  "instructions": [
+    "Complete each part by rating yourself in each category from 1 to 4 using the Scoring Descriptions. Choose the closest fit, not the ideal answer or the temporary exception. If two scores feel accurate, choose the lower score. Record each category score in the blank provided.",
+    "Transfer your scores to the scorecard and sum the total.",
+    "Locate your Combined Result. This result shows how the major areas of the test are working together and helps identify your current PLACE.",
+    "Follow the Next Step listed in Your Combined Results. Then return to the Strengthening Your PLACE section for the category or categories identified and complete the action step that matches your current score.",
+    "Revisit the scoring categories after intentional practice. Look for visible evidence of growth, then continue strengthening one category at a time."
+  ],
+  "parts": [
+    {
+      "id": "culture",
+      "title": "THE CULTURE TEST",
+      "shortTitle": "Culture",
+      "subtitle": "Cultivating a confident culture",
+      "scorecardTitle": "THE CULTURE TEST SCORECARD",
+      "maxScore": 40,
+      "ranges": [
+        {
+          "label": "Collapsed Culture",
+          "min": 10,
+          "max": 16
+        },
+        {
+          "label": "Conflicted Culture",
+          "min": 17,
+          "max": 23
+        },
+        {
+          "label": "Coasting Culture",
+          "min": 24,
+          "max": 29
+        },
+        {
+          "label": "Constructive Culture",
+          "min": 30,
+          "max": 35
+        },
+        {
+          "label": "Confident Culture",
+          "min": 36,
+          "max": 40
+        }
+      ],
+      "categories": [
+        {
+          "id": "competence",
+          "partId": "culture",
+          "order": 1,
+          "name": "Competence",
+          "prompt": "Are you building confidence through capable, reliable leadership?",
+          "body": "Competence is the capability people can trust. It shows when leaders understand the work, prepare responsibly, make sound decisions, follow through, and develop others. Strong competence does not mean one person can do everything; it means the culture can rely on capable leadership and shared skill.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Important responsibilities are handled inconsistently or without enough preparation. People often compensate for gaps, redo work, or wait for someone else to rescue the process. Confidence in leadership capability is low."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Capability is visible in some areas but unreliable in others. Some work is handled well, while other work depends on urgency, individual heroics, or a few people repeatedly stepping in. Trust in the system is uneven."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "You generally understand the work, prepare responsibly, and make sound decisions. However, some skills, systems, or delegated responsibilities still need development before capability is dependable across the culture."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Competence is credible and shared. You prepare, decide, execute, learn, and develop others so the work does not depend on one person's expertise or last-minute intervention. Capability can be carried by more than one leader."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Choose one responsibility or process that people no longer trust. Name what is missing: skill, training, standard, resource, ownership, or follow-through. Strengthen that one gap first so people can see capability beginning to return."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Find one area that usually depends on rescue. Clarify what “done well” looks like, who owns it, and what training or tool is needed. The goal is to move the work from emergency intervention to dependable completion."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Choose one important process and gather evidence about quality, timeliness, clarity, and follow-through. Identify the weakest point and improve that first. Review the process again in thirty days to see whether confidence has increased."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Transfer one area of expertise to another person. Document the steps, judgment points, common mistakes, and decision rules. Judgment points are the moments where someone must decide what to do next, not just follow a step. Coach the person through real responsibility and verify that capability remains strong when you step back."
+            }
+          ]
+        },
+        {
+          "id": "character",
+          "partId": "culture",
+          "order": 2,
+          "name": "Character",
+          "prompt": "Does your conduct remain trustworthy across people, pressure, and position?",
+          "body": "Character is the trustworthiness of leadership across people, pressure, and position. It shows when words and actions match, standards are applied fairly, mistakes are owned, and truth is told even when it costs something. Strong character keeps authority from becoming self-protection.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Words and behavior regularly contradict each other. Favoritism, secrecy, blame, or self-protection has weakened trust. People are unsure which standard will apply or whether leadership can be trusted."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "You value integrity, but pressure, relationship, or convenience can create exceptions. You may apologize after mistakes, yet the same patterns return because repair has not become disciplined change. Trust is present, but unstable."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Your values are increasingly visible in decisions, relationships, and accountability. People can see your desire to act with integrity. A few pressure points still expose inconsistency or reluctance to fully own impact."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Character is steady across public and private settings. You tell the truth, own mistakes, keep commitments, apply standards fairly, and choose what is right even when it costs influence, comfort, or convenience."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Name one place where your actions have not matched your words. Identify who was affected and what trust was weakened. Take one visible repair step, such as apologizing, correcting a decision, changing a pattern, or clarifying the standard."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Identify the relationship, pressure, or situation where you are most likely to make an exception to your values. Write the standard you intend to hold before the next decision arrives. Decide in advance so pressure does not decide for you."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Invite a trusted person to name one inconsistency they have observed. Listen without defense, choose one measurable correction, and report back after practicing it. Character strengthens when correction becomes visible change."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Make one values-based decision clear enough for others to understand the principle behind it. Do not make the explanation about praising the leader. Build the principle into a repeatable standard the culture can use again."
+            }
+          ]
+        },
+        {
+          "id": "clarity",
+          "partId": "culture",
+          "order": 3,
+          "name": "Clarity",
+          "prompt": "Can people understand the course, their responsibility, and what happens next?",
+          "body": "Clarity is shared understanding that people can use. It helps people know what matters, what was decided, who is responsible, what happens next, and where questions should go. Strong clarity turns information into action and reduces guessing, confusion, and repeated correction.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Priorities, roles, standards, or decisions are vague or contradictory. People rely on rumors, guesses, repeated approvals, or personal interpretation because the direction is not usable. Confusion slows the work."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Some messages are clear, but timing, context, ownership, or follow-up is inconsistent. Different people may leave the same conversation with different understandings. Clarity depends too much on the situation or messenger."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Expectations and responsibilities are generally understandable. You check for questions and repeat what matters. Complex changes, transitions, or handoffs can still create avoidable confusion."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Clarity is timely, practical, and easy to act on. People know what was decided, why it matters, who owns each part, what is still undecided, and when the next update or review will happen."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Rewrite one confusing expectation in plain language. Include the outcome, owner, deadline, standard, and first step. Then ask the people affected what remains unclear and revise the message before work continues."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "After one meeting, ask participants to explain what they heard and what they will do next. Listen for different interpretations. Correct the message before confusion turns into mistakes or repeated conversations."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Create a one-page guide for a current priority. Include purpose, roles, who can make which decisions, milestones, and when updates will happen. Test whether people can use it without needing another explanation."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Review one major communication from announcement to action. Identify where understanding weakened, strengthen that handoff, and teach the improved clarity practice to other leaders. A handoff is the point where responsibility, information, or action moves from one person or group to another. Clarity matures when understanding survives transfer."
+            }
+          ]
+        },
+        {
+          "id": "courage",
+          "partId": "culture",
+          "order": 4,
+          "name": "Courage",
+          "prompt": "Are you securing what matters through timely truth and responsible action?",
+          "body": "Courage is the willingness to tell the truth and act responsibly when something important is at stake. It addresses harmful behavior, protects values, names difficult reality, and follows through. Strong courage joins care, compassion, candidness, and correction so the standard is clear and dignity is protected.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Serious concerns are ignored, delayed, or passed to others. Harmful behavior gains strength because people have learned that the culture may not address it. Avoidance is weakening trust."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "You address some issues, but timing and tone depend on comfort, relationship, or risk. Conversations may be too soft to create change or too sharp to preserve dignity. Courage appears, but inconsistently."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "You are naming concerns earlier and handling difficult conversations with more steadiness. You are more willing to act, but follow-through or consistency across people may still need reinforcement."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "You address difficult reality promptly, specifically, and fairly. You protect dignity without hiding the standard, take responsible action, and remain engaged through correction, consequence, repair, and review."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Name the difficult issue you have been avoiding. Write the observable behavior, its impact, the required standard, and the first conversation that must happen. Address the issue before avoidance becomes permission."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Prepare one courageous conversation using facts rather than labels. Write what happened, why it matters, what must change, and how follow-through will be reviewed. Be direct enough to protect the standard and respectful enough to preserve dignity."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Review a recent hard conversation. Ask whether care weakened clarity or frustration weakened dignity. Write the sentence you should use next time and practice it before the next difficult moment."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Build a courageous-response standard for your team. Clarify how concerns are raised, examined, addressed, documented, repaired, and reviewed. Include repair: name harm, correct what can be corrected, and rebuild trust through follow-through. Model the standard in one real case."
+            }
+          ]
+        },
+        {
+          "id": "certainty",
+          "partId": "culture",
+          "order": 5,
+          "name": "Certainty",
+          "prompt": "Does the culture remain dependable when conditions, emotions, or personnel change?",
+          "body": "Certainty is dependable ground people can stand on when conditions change. It does not mean every outcome is guaranteed or controlled. It means values, standards, communication, support, and leadership responses are stable enough for people to trust the culture under pressure.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "The culture feels unpredictable. Standards, responses, and priorities may change without explanation, so people protect themselves and wait to see which version of leadership will appear. Trust is fragile."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Some anchors are dependable, but exceptions or uncommunicated changes create uncertainty. People may believe the stated values, yet wonder whether those values will hold under pressure. Dependability is uneven."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Values, routines, and responses are becoming more consistent. When conditions change, you usually explain what will stay the same and what must adjust. Follow-through can still vary enough to create doubt."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "The culture gives people dependable ground. People know which values will hold, how decisions will be made, what support is available, and how leaders will respond when plans, pressure, or personnel change."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Ask three people where the culture feels unpredictable. Listen for places where standards, communication, decisions, or leadership responses seem to change without explanation. Choose the uncertainty causing the most damage and state what will remain consistent."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Identify one standard that is applied differently across people or moments. Clarify the principle, the legitimate exceptions, and how exceptions will be explained. This helps people distinguish flexibility from favoritism."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "During one current change, communicate two lists: what is changing and what is not changing. Revisit both after thirty days. Correct any gap between what was promised and what people actually experienced."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Create a certainty map for one high-pressure process. Include guiding values, decision owners, communication rhythm, available support, leader responses, and review timing. Test the map during pressure or personnel change and revise it until people know what stays steady."
+            }
+          ]
+        },
+        {
+          "id": "curiosity",
+          "partId": "culture",
+          "order": 6,
+          "name": "Curiosity",
+          "prompt": "Does the culture make room for questions, evidence, and perspectives that may change the course?",
+          "body": "Curiosity is the culture’s ability to make room for questions, evidence, and perspectives. It helps leaders ask before assuming, learn before labeling, and check the course before familiarity becomes drift. Strong curiosity creates safety for honest input while still allowing leaders to make responsible decisions.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Questions, disagreement, or unfamiliar information are treated as threats. People learn to stay silent, and leaders make decisions from a narrowed view. The culture protects assumptions instead of testing them."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Input is invited selectively. Defensiveness, time pressure, or status may determine which questions receive serious attention. People may speak up in some settings but stay quiet in others."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "You ask better questions, seek evidence, and make room for perspectives beyond your own. The culture is becoming more teachable. Under strain, however, leaders can still move too quickly from inquiry to conclusion."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Curiosity is disciplined and safe. People can raise questions, challenge assumptions, test evidence, and offer alternatives. Leaders listen seriously, decide responsibly, and explain how input shaped the course."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "In one conversation, pause before making your first conclusion. Ask: What happened? What am I missing? What evidence would change my view? Listen before deciding so assumption does not narrow the culture."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Invite input from one person whose perspective is usually missing. Summarize what you heard before stating your decision. This shows that input was seriously considered, even when every suggestion cannot be used."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Hold a thirty-minute assumption review on one current priority. List what the team knows, what the team believes, and what still needs to be tested. Assign the most important unanswered question to someone who can gather evidence."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Create a recurring question-and-review practice, such as after-action questions, listening rounds, evidence reviews, or assumption checks. Track whether the practice changes decisions. Curiosity matures when it improves judgment rather than becoming ceremonial input."
+            }
+          ]
+        },
+        {
+          "id": "commitment",
+          "partId": "culture",
+          "order": 7,
+          "name": "Commitment",
+          "prompt": "Are people sustaining responsibility after attention, emotion, or convenience fades?",
+          "body": "Commitment is responsibility that continues after excitement, attention, or convenience fades. It shows in follow-through, ownership, honest capacity, and early communication when strain appears. Strong commitment helps people trust that promises will be carried, completed, or renegotiated responsibly.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Promises, priorities, and responsibilities are frequently abandoned or left unfinished. People hesitate to rely on one another because stated commitments often do not survive competing demands. Follow-through is weak."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Commitment is sincere but uneven. Work may begin with energy and then lose connection when attention shifts, obstacles appear, or ownership becomes uncomfortable. People mean well, but the pattern does not always hold."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "You and your team usually follow through and are becoming more honest about capacity and tradeoffs. Some commitments still need clearer ownership, milestones, or recovery plans when progress slips."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Commitment is dependable and shared. People understand the purpose, accept real ownership, communicate early when strain appears, and continue or renegotiate responsibly instead of quietly disconnecting."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "List the commitments that are overdue, unclear, or unfinished. Choose one to complete, one to renegotiate honestly, and one to release if it no longer fits. This helps rebuild trust by refusing to let promises drift."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "For one priority, name the owner, reason, milestones, support, and recovery plan. Review these pieces before initial energy fades. Commitment becomes more dependable when people know what they are carrying and how to continue."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Track one shared commitment for thirty days. Address slippage at the first missed handoff, unclear ownership, or delayed milestone. Ask what support or correction is needed to reconnect responsibility."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Teach responsible commitment by modeling how to say yes, no, not yet, or “we need to renegotiate.” Build that language into planning so the culture values honest ownership over saying yes just to look supportive when the person is not truly able or willing to follow through."
+            }
+          ]
+        },
+        {
+          "id": "conduct",
+          "partId": "culture",
+          "order": 8,
+          "name": "Conduct",
+          "prompt": "Do daily behaviors confirm the culture your words describe?",
+          "body": "Conduct is the culture people can observe in daily behavior. It shows in tone, preparation, follow-through, meetings, handoffs, correction, and conflict. Strong conduct proves that stated commitments are real because people can see the values being practiced consistently.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Daily behavior regularly contradicts stated values. Disrespect, avoidance, poor follow-through, or careless handoffs may be normalized because consequences are unclear or inconsistent. The culture people hear is not the culture they experience."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Expected conduct is visible in calm moments but unreliable under pressure. Leaders and teams may know the standard without practicing or reinforcing it consistently. Behavior changes too much with stress or setting."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Behavior increasingly matches the stated culture. You name conduct specifically, model expectations, and address patterns. Consistency across settings, teams, or leaders still needs work."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Conduct confirms the culture. Leaders and team members practice the standard in routine and difficult moments, correct deviations fairly, repair harm, and reinforce behavior that strengthens trust and contribution."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Choose one value that has become too abstract. Translate it into two observable behaviors the culture should practice and one behavior the culture must stop tolerating. Conduct improves when values become visible."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Identify one setting where conduct weakens under pressure. Before the next occurrence, rehearse the expected words, handoff, or response. Afterward, review whether behavior matched the standard."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Observe one recurring cultural moment for four weeks. Record specific evidence of what confirms the stated culture and what contradicts it. Use the evidence to decide what needs reinforcement, correction, or recognition."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Build a simple behavior guide from real examples instead of slogans. Show what the standard looks like in meetings, feedback, conflict, handoffs, and follow-through. Teach it, model it, invite correction, and use it in recognition and accountability."
+            }
+          ]
+        },
+        {
+          "id": "connection",
+          "partId": "culture",
+          "order": 9,
+          "name": "Connection",
+          "prompt": "Are people close enough to contribute, be known, and remain connected to the course?",
+          "body": "Connection keeps people close enough to contribute, be known, receive support, and remain linked to the shared work. It includes information flow, relational contact, inclusion, handoffs, and care. Strong connection prevents people from becoming isolated, overlooked, or left without the attention, information, or support they need.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "People work in isolation, important voices are absent, and relational distance allows strain to go unnoticed. Belonging depends on proximity to power instead of meaningful participation. Disconnection is damaging trust and contribution."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Some relationships are strong, but connection is uneven across roles, teams, or individuals. Handoffs, information, and care can break down at the edges. Some people feel included while others feel distant."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "You create regular contact, invite contribution, and notice disconnection earlier. A few people or groups may still remain peripheral, overloaded, or unclear about how their work connects to the whole."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Connection is intentional and inclusive. People are known, heard, accountable, and linked to the shared course. Handoffs are clear, distance is noticed early, and no one has to become a crisis to receive attention."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Identify one person or group currently at the edge of information, relationship, or decision-making. Create one meaningful point of contact this week. Ask what they are carrying, what they are missing, and what would help them reconnect."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Map one recurring handoff between two people, roles, or teams. Ask both sides where connection breaks. Repair one specific gap so information, responsibility, and support move more dependably."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Use a regular check-in to ask three questions: What are you carrying? Where are you unclear? Where do you need connection or support? Respond with one practical support or clarification."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Audit connection across the culture. Check who gets information, who gets heard, who gets invited, and who gets support. Identify who is regularly included and who is easily overlooked. Address the most consequential gap and assign someone to keep watching for disconnection."
+            }
+          ]
+        },
+        {
+          "id": "culture-carriers",
+          "partId": "culture",
+          "order": 10,
+          "name": "Culture Carriers",
+          "prompt": "Can people understand, practice, and continue the culture beyond one visible leader?",
+          "body": "Culture carriers are the people who can understand, practice, reinforce, and pass on the culture beyond one visible leader. They do more than repeat language; they carry judgment, values, behavior, and care. Strong culture carriers help the culture continue through growth, transition, and change.",
+          "scoringDescriptions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "The culture depends heavily on one leader or a small inner circle. When they are absent, standards, language, and follow-through weaken quickly. The culture has not yet been shared widely enough to continue."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Some people can repeat the culture's language, but practice and ownership are uneven. Leaders may delegate tasks without also transferring judgment, responsibility, or permission to reinforce the culture. The culture is partially shared, but still fragile."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Multiple people can model and explain important cultural practices. Transfer is happening, but decisions, correction, or continuity may still return too quickly to the central leader. Shared ownership is growing, but not yet fully reliable."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "The culture is shared and able to continue beyond one person. People across roles can carry the values, judgment, conduct, and care of the culture. They can develop others and continue the culture through transition without merely copying one leader or depending on that leader's presence."
+            }
+          ],
+          "strengtheningActions": [
+            {
+              "value": 1,
+              "label": "Collapsed",
+              "text": "Name one cultural responsibility that currently depends mostly on you. Choose one person to observe it, practice it with support, and receive feedback. The goal is to begin moving culture from one-leader dependence to shared ownership."
+            },
+            {
+              "value": 2,
+              "label": "Conflicted",
+              "text": "Ask three people to explain the culture in their own words and give one example of how they carry it. Use the gaps to clarify what still needs to be taught, modeled, or practiced."
+            },
+            {
+              "value": 3,
+              "label": "Coasting",
+              "text": "Give a developing culture carrier real authority to lead one cultural practice, conversation, or review. Coach before and after, but do not take the responsibility back. Let them grow in judgment and ownership."
+            },
+            {
+              "value": 4,
+              "label": "Constructive",
+              "text": "Create a culture-carrier pathway: show the practice, explain it, let someone practice it, entrust real responsibility, review the result, and release them to carry it with others. Use the pathway across roles until someone else can explain, practice, and reinforce the culture without waiting for you."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": {
+    "type": "totalRange",
+    "partId": "culture",
+    "maxScore": 40,
+    "ranges": [
+      {
+        "id": "collapsed-culture",
+        "title": "Collapsed Culture",
+        "scoreRange": "10-16",
+        "min": 10,
+        "max": 16,
+        "body": "The cultural system is unstable, so people may protect themselves instead of contributing freely. Leadership, clarity, trust, follow-through, or shared ownership may be too inconsistent for the culture to feel dependable. People may compensate for gaps, work around unclear processes, or wait for someone else to rescue what the system should carry. This result calls for stabilization first: restore basic trust, safety, responsibility, and clarity before trying to expand.",
+        "nextStep": "Raise your total score to 17 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestCategories"
+      },
+      {
+        "id": "conflicted-culture",
+        "title": "Conflicted Culture",
+        "scoreRange": "17-23",
+        "min": 17,
+        "max": 23,
+        "body": "The culture has working parts, but the experience is inconsistent. People may trust one leader, process, or relationship while feeling uncertain in another. This creates tension because people cannot always predict which version of the culture they will experience. The next stage requires clearer expectations, stronger connection, and more consistent follow-through so confidence is shared across the whole environment.",
+        "nextStep": "Raise your total score to 24 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestCategories"
+      },
+      {
+        "id": "coasting-culture",
+        "title": "Coasting Culture",
+        "scoreRange": "24-29",
+        "min": 24,
+        "max": 29,
+        "body": "The culture is functional, but it may be relying too much on habit, informal knowledge, familiar people, or quiet compliance. Things may work in normal conditions but become fragile under pressure, transition, conflict, or growth. The culture is no longer primarily reactive, but it is not yet strong enough to assume it will hold. The next stage is to turn informal strength into intentional, transferable practice.",
+        "nextStep": "Raise your total score to 30 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestCategories"
+      },
+      {
+        "id": "constructive-culture",
+        "title": "Constructive Culture",
+        "scoreRange": "30-35",
+        "min": 30,
+        "max": 35,
+        "body": "The culture is healthy and improving. People are beginning to see credible evidence of capability, clarity, conduct, connection, and shared responsibility. The culture is strong enough to build from, but the key question is durability. The next work is making sure it can hold under pressure, transfer beyond central leaders, and remain trustworthy when tested.",
+        "nextStep": "Raise your total score to 36 or higher by raising the score of your lowest category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestCategories"
+      },
+      {
+        "id": "confident-culture",
+        "title": "Confident Culture",
+        "scoreRange": "36-40",
+        "min": 36,
+        "max": 40,
+        "body": "The culture is strong, trusted, and increasingly reproducible. People understand the course, contribute with accountability, stay connected, and carry the culture beyond one visible leader. This is the strongest C-Test range, but it is not a finish line. Confidence still needs maintenance so it is preserved and reproduced through growth, transition, and change.",
+        "nextStep": "Keep your total score at 36 or higher. Work toward a score of 4 in every category, one at a time. After you complete this step, rescore the test and take the next step.",
+        "target": "lowestCategories"
+      }
+    ]
+  }
+}
